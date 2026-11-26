@@ -1,0 +1,71 @@
+{
+  "candidates": [
+    {
+      "acceptance_score": 3,
+      "assignees": [],
+      "blocking_dependencies": [
+        "no screenshot by user decision (2026-11-26); PR must say so, citing UI already merged in #9021 (Flagsmith DC03)",
+        "human writes the commit message and PR description",
+        "human forks, pushes and opens the PR"
+      ],
+      "confidence": "high",
+      "duplicate_prs": [
+        {
+          "fixes_reference": false,
+          "number": 9018,
+          "org": "Flagsmith",
+          "overlap": "definite_duplicate",
+          "rationale": "code part only: services.py complete path, _apply_rollout_decision removes the rollout override; merged 2026-11-23, in v2.295.0. Did not touch docs/.",
+          "repo": "flagsmith",
+          "url": "https://github.com/Flagsmith/flagsmith/pull/9018"
+        },
+        {
+          "fixes_reference": false,
+          "number": 9021,
+          "org": "Flagsmith",
+          "overlap": "definite_duplicate",
+          "rationale": "code part only: CompleteExperimentModal rollout decision UI; merged 2026-11-23, in v2.295.0. Did not touch docs/.",
+          "repo": "flagsmith",
+          "url": "https://github.com/Flagsmith/flagsmith/pull/9021"
+        }
+      ],
+      "evidence_path": "09-flagsmith/evidence/flagsmith-9120.md",
+      "github_state": "open",
+      "hard_gate_failed": false,
+      "impact_score": 2,
+      "issue_number": 9120,
+      "issue_updated_at": "2026-11-26T12:52:52Z",
+      "kind": "issue",
+      "labels": [],
+      "last_verified_at": "2026-11-26T13:27:26Z",
+      "maintainer_signals": [
+        "linked to Linear ENG-693 by linear-code[bot]; internal status unknown (possible_overlap)",
+        "no maintainer comment; human's claim at 2026-11-26T12:52:51Z addressed the reporter, unanswered",
+        "no open PR touches docs/docs/experimentation/analyse-an-experiment.md",
+        "pre-v2.295.0 completed experiments keep stale overrides (migration 0020 adds fields only): maintainer decision"
+      ],
+      "next_action": "外部 checkout 分支 docs/experiment-complete-rollout 已改好「Ending the experiment」一節（未 commit，prettier 通過）。人補截圖或說明、自己寫 commit 與 PR 描述（Contributes to #9120），再 fork、推送、開 PR。舊實驗殘留 override 的問題見 maintainer-question 草稿。",
+      "org": "Flagsmith",
+      "repo": "flagsmith",
+      "score_rationale": "本候選只涵蓋文件落差；程式修復是他人的 #9018/#9021（definite_duplicate，已發版），不歸給本庫。acceptance 3：單一文件段落，與已合併行為一致，但 Linear ENG-693 可能內部已有人做。impact 2：文件現在教的流程在 v2.295.0 以上已不存在。不主張使用量。",
+      "skills_match": [
+        "docs",
+        "Docusaurus",
+        "experimentation"
+      ],
+      "sources": [
+        "https://github.com/Flagsmith/flagsmith/issues/9120",
+        "https://github.com/Flagsmith/flagsmith/pull/9018",
+        "https://github.com/Flagsmith/flagsmith/pull/9021"
+      ],
+      "status": "READY_FOR_HUMAN_PR",
+      "title": "docs gap: analyse-an-experiment still says end the experiment, then update the flag by hand (code fixed in v2.295.0)",
+      "url": "https://github.com/Flagsmith/flagsmith/issues/9120"
+    }
+  ],
+  "directory": "09-flagsmith",
+  "errors": [],
+  "last_verified_at": "2026-11-26T13:27:26Z",
+  "partial": false,
+  "schema_version": 1
+}
