@@ -1,7 +1,144 @@
 {
-  "claim_since": "2026-10-07T04:59:04Z",
+  "claim_since": "2026-10-07T14:14:33Z",
   "errors": [],
   "issues": [
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "ting668",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T05:24:59Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 2644,
+      "org": "apache",
+      "repo": "age",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] String comparison uses the PostgreSQL collation instead of Unicode code-point order",
+      "url": "https://github.com/apache/age/issues/2644"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "ting668",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T05:23:39Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 2643,
+      "org": "apache",
+      "repo": "age",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] Parameterized IN lists lose null three-valued logic and numeric equality",
+      "url": "https://github.com/apache/age/issues/2643"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "open_pr:#78282",
+        "default",
+        "maintainer-filed"
+      ],
+      "assignees": [],
+      "author": "potiuk",
+      "author_association": "MEMBER",
+      "comments": 0,
+      "created_at": "2026-12-06T11:45:24Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 78281,
+      "org": "apache",
+      "repo": "airflow",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "#78282",
+      "title": "Remove the modal<1.7.0 cap from the Modal provider",
+      "url": "https://github.com/apache/airflow/issues/78281"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "saranyaaRT",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T10:13:26Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [
+        "kind:feature",
+        "needs-triage"
+      ],
+      "linked_pr": true,
+      "number": 78274,
+      "org": "apache",
+      "repo": "airflow",
+      "self_claim": true,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "S3CreateObjectOperator: support passing extra_args (e.g. ContentType) to S3Hook",
+      "url": "https://github.com/apache/airflow/issues/78274"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "saranyaaRT",
+      "author_association": "NONE",
+      "comments": 1,
+      "created_at": "2026-12-06T07:29:01Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [
+        "kind:feature",
+        "needs-triage"
+      ],
+      "linked_pr": true,
+      "number": 78266,
+      "org": "apache",
+      "repo": "airflow",
+      "self_claim": true,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "LocalFilesystemToS3Operator: support passing extra_args (e.g. ContentType) to S3Hook",
+      "url": "https://github.com/apache/airflow/issues/78266"
+    },
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
@@ -216,7 +353,7 @@
       "assignees": [],
       "author": "shahar1",
       "author_association": "CONTRIBUTOR",
-      "comments": 7,
+      "comments": 9,
       "created_at": "2026-12-05T14:51:27Z",
       "fix": "high",
       "fix_reasons": [
@@ -243,125 +380,53 @@
         "linked_pr"
       ],
       "assignees": [],
-      "author": "zhengdaodeguL",
-      "author_association": "CONTRIBUTOR",
+      "author": "yairba",
+      "author_association": "NONE",
       "comments": 0,
-      "created_at": "2026-12-05T10:26:34Z",
+      "created_at": "2026-12-06T09:10:58Z",
       "fix": "medium",
       "fix_reasons": [
-        "default"
+        "label:bug"
       ],
-      "labels": [],
+      "labels": [
+        "bug"
+      ],
       "linked_pr": true,
-      "number": 78193,
+      "number": 1691,
       "org": "apache",
-      "repo": "airflow",
+      "repo": "answer",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "Expose virtual deprecated modules on their parent packages",
-      "url": "https://github.com/apache/airflow/issues/78193"
+      "title": "Default robots.txt disallows /answer/api, so Google renders pages empty and flags them as Soft 404",
+      "url": "https://github.com/apache/answer/issues/1691"
     },
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "claimed:AnuragRaut08",
-        "default"
+        "merged_pr:#2164",
+        "default",
+        "maintainer-filed"
       ],
       "assignees": [],
-      "author": "seanghaeli",
-      "author_association": "CONTRIBUTOR",
-      "comments": 1,
-      "created_at": "2026-12-05T10:21:06Z",
-      "fix": "medium",
+      "author": "moonming",
+      "author_association": "MEMBER",
+      "comments": 0,
+      "created_at": "2026-12-06T09:11:15Z",
+      "fix": "low",
       "fix_reasons": [
-        "default"
+        "title:docs"
       ],
       "labels": [],
       "linked_pr": false,
-      "number": 78192,
+      "number": 2165,
       "org": "apache",
-      "repo": "airflow",
+      "repo": "apisix-website",
       "self_claim": false,
-      "taken": "claimed",
-      "taken_evidence": "AnuragRaut08",
-      "title": "On SQLite a new trigger can reuse a deleted trigger's id, and its Logs tab then shows the deleted trigger's lines",
-      "url": "https://github.com/apache/airflow/issues/78192"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "zhengdaodeguL",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T09:00:43Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 78189,
-      "org": "apache",
-      "repo": "airflow",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "Mapped task graph color depends on task instance order",
-      "url": "https://github.com/apache/airflow/issues/78189"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "zhengdaodeguL",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T08:30:21Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 78185,
-      "org": "apache",
-      "repo": "airflow",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "DB manager migration checks fail when the database has multiple heads",
-      "url": "https://github.com/apache/airflow/issues/78185"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "zhengdaodeguL",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T07:43:46Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 78182,
-      "org": "apache",
-      "repo": "airflow",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "execute_interactive does not report nonzero subprocess exits",
-      "url": "https://github.com/apache/airflow/issues/78182"
+      "taken": "merged_pr",
+      "taken_evidence": "#2164",
+      "title": "bug: Astro build does not sync Chinese translations for docs/general",
+      "url": "https://github.com/apache/apisix-website/issues/2165"
     },
     {
       "acceptance": "medium",
@@ -369,49 +434,26 @@
         "default"
       ],
       "assignees": [],
-      "author": "seanghaeli",
-      "author_association": "CONTRIBUTOR",
+      "author": "fetilly",
+      "author_association": "NONE",
       "comments": 0,
-      "created_at": "2026-12-05T07:10:50Z",
+      "created_at": "2026-12-06T13:53:12Z",
       "fix": "medium",
       "fix_reasons": [
         "default"
       ],
-      "labels": [],
+      "labels": [
+        "Component: Python"
+      ],
       "linked_pr": false,
-      "number": 78181,
+      "number": 55970,
       "org": "apache",
-      "repo": "airflow",
+      "repo": "arrow",
       "self_claim": false,
       "taken": "free",
       "taken_evidence": "",
-      "title": "A finished trigger's last log lines sometimes go only to the triggerer's output, not to its log",
-      "url": "https://github.com/apache/airflow/issues/78181"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "zhengdaodeguL",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T07:02:50Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 78179,
-      "org": "apache",
-      "repo": "airflow",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "Database retry helper does not honor Tenacity keyword overrides",
-      "url": "https://github.com/apache/airflow/issues/78179"
+      "title": "[Python] Concurrent first calls to pyarrow.array() deadlock on free-threaded CPython with the GIL enabled",
+      "url": "https://github.com/apache/arrow/issues/55970"
     },
     {
       "acceptance": "medium",
@@ -419,25 +461,27 @@
         "default"
       ],
       "assignees": [],
-      "author": "vatsrahul1001",
+      "author": "eitsupi",
       "author_association": "CONTRIBUTOR",
-      "comments": 12,
-      "created_at": "2026-12-05T06:40:15Z",
-      "fix": "high",
+      "comments": 0,
+      "created_at": "2026-12-06T10:55:15Z",
+      "fix": "medium",
       "fix_reasons": [
-        "default",
-        "body>6000"
+        "default"
       ],
-      "labels": [],
+      "labels": [
+        "Component: R",
+        "Type: bug"
+      ],
       "linked_pr": false,
-      "number": 78178,
+      "number": 55969,
       "org": "apache",
-      "repo": "airflow",
+      "repo": "arrow",
       "self_claim": false,
-      "taken": "skipped",
+      "taken": "free",
       "taken_evidence": "",
-      "title": "Status of testing of Apache Airflow 3.4.1rc1",
-      "url": "https://github.com/apache/airflow/issues/78178"
+      "title": "[R] Avoid executing queries in `dim()` for lazy Arrow objects",
+      "url": "https://github.com/apache/arrow/issues/55969"
     },
     {
       "acceptance": "medium",
@@ -463,6 +507,33 @@
       "taken_evidence": "",
       "title": "[C++][FlightRPC][ODBC] Support parameter binding (SQLBindParameter, SQLNumParams, SQLDescribeParam)",
       "url": "https://github.com/apache/arrow/issues/55967"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "otegami",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T06:07:15Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [
+        "Type: enhancement"
+      ],
+      "linked_pr": false,
+      "number": 5114,
+      "org": "apache",
+      "repo": "arrow-adbc",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "glib: add gadbc_connection_get_current_catalog()",
+      "url": "https://github.com/apache/arrow-adbc/issues/5114"
     },
     {
       "acceptance": "medium",
@@ -498,7 +569,7 @@
       "assignees": [],
       "author": "vchance",
       "author_association": "NONE",
-      "comments": 1,
+      "comments": 2,
       "created_at": "2026-12-06T00:24:25Z",
       "fix": "medium",
       "fix_reasons": [
@@ -521,51 +592,26 @@
         "default"
       ],
       "assignees": [],
-      "author": "adriangb",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T05:44:54Z",
-      "fix": "medium",
+      "author": "waynr",
+      "author_association": "NONE",
+      "comments": 2,
+      "created_at": "2026-12-06T05:39:28Z",
+      "fix": "high",
       "fix_reasons": [
-        "default"
+        "label:enhancement"
       ],
-      "labels": [],
+      "labels": [
+        "enhancement"
+      ],
       "linked_pr": false,
-      "number": 12562,
+      "number": 942,
       "org": "apache",
-      "repo": "arrow-rs",
+      "repo": "arrow-rs-object-store",
       "self_claim": false,
-      "taken": "free",
+      "taken": "skipped",
       "taken_evidence": "",
-      "title": "Parquet push decoder: decode batch windows in reverse order for reversed scans",
-      "url": "https://github.com/apache/arrow-rs/issues/12562"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "slfan1989"
-      ],
-      "author": "slfan1989",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T08:50:47Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:failure"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 2796,
-      "org": "apache",
-      "repo": "auron",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "slfan1989",
-      "title": "Fix CentOS 7 yum repository failures in amd64 release builds",
-      "url": "https://github.com/apache/auron/issues/2796"
+      "title": "Implement MultipartStore for LocalFileSystem",
+      "url": "https://github.com/apache/arrow-rs-object-store/issues/942"
     },
     {
       "acceptance": "blocked",
@@ -599,29 +645,30 @@
       "url": "https://github.com/apache/beam/issues/41989"
     },
     {
-      "acceptance": "medium",
+      "acceptance": "blocked",
       "acceptance_reasons": [
+        "open_pr:#146",
         "default"
       ],
       "assignees": [],
-      "author": "squakez",
+      "author": "Croway",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T09:05:38Z",
+      "created_at": "2026-12-06T12:31:03Z",
       "fix": "medium",
       "fix_reasons": [
         "default"
       ],
       "labels": [],
       "linked_pr": false,
-      "number": 7017,
+      "number": 147,
       "org": "apache",
-      "repo": "camel-k",
+      "repo": "camel-upgrade-recipes",
       "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Release 2.11.1",
-      "url": "https://github.com/apache/camel-k/issues/7017"
+      "taken": "open_pr",
+      "taken_evidence": "#146",
+      "title": "Test the Camel Spring Boot latest aggregate end to end",
+      "url": "https://github.com/apache/camel-upgrade-recipes/issues/147"
     },
     {
       "acceptance": "medium",
@@ -674,9 +721,9 @@
       "url": "https://github.com/apache/datafusion/issues/28045"
     },
     {
-      "acceptance": "medium",
+      "acceptance": "blocked",
       "acceptance_reasons": [
-        "default"
+        "linked_pr"
       ],
       "assignees": [],
       "author": "zhaohaisun",
@@ -688,13 +735,13 @@
         "default"
       ],
       "labels": [],
-      "linked_pr": false,
+      "linked_pr": true,
       "number": 28043,
       "org": "apache",
       "repo": "datafusion",
       "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
       "title": "`-x` raises \"Arithmetic overflow\" only when the Parquet file has statistics",
       "url": "https://github.com/apache/datafusion/issues/28043"
     },
@@ -706,7 +753,7 @@
       "assignees": [],
       "author": "zhaohaisun",
       "author_association": "NONE",
-      "comments": 0,
+      "comments": 2,
       "created_at": "2026-12-05T16:07:17Z",
       "fix": "medium",
       "fix_reasons": [
@@ -726,31 +773,27 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "assigned"
+        "linked_pr"
       ],
-      "assignees": [
-        "coderfender"
-      ],
-      "author": "coderfender",
+      "assignees": [],
+      "author": "ewoodbury",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T06:12:30Z",
+      "created_at": "2026-12-06T06:10:35Z",
       "fix": "medium",
       "fix_reasons": [
-        "label:bug"
+        "default"
       ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": false,
-      "number": 28039,
+      "labels": [],
+      "linked_pr": true,
+      "number": 3005,
       "org": "apache",
-      "repo": "datafusion",
+      "repo": "datafusion-ballista",
       "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "coderfender",
-      "title": "FilterExec uses default selectivity for IS NOT NULL inside a conjunction",
-      "url": "https://github.com/apache/datafusion/issues/28039"
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "Static planner: losing an executor during the final stage leaves stale results in the job output",
+      "url": "https://github.com/apache/datafusion-ballista/issues/3005"
     },
     {
       "acceptance": "blocked",
@@ -813,10 +856,9 @@
       "url": "https://github.com/apache/datafusion-comet/issues/7876"
     },
     {
-      "acceptance": "medium",
+      "acceptance": "blocked",
       "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
+        "linked_pr"
       ],
       "assignees": [],
       "author": "andygrove",
@@ -832,13 +874,13 @@
         "regression",
         "requires-triage"
       ],
-      "linked_pr": false,
+      "linked_pr": true,
       "number": 7875,
       "org": "apache",
       "repo": "datafusion-comet",
       "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
       "title": "size() over a nondeterministic child falls back even where no NULL guard is emitted",
       "url": "https://github.com/apache/datafusion-comet/issues/7875"
     },
@@ -866,6 +908,107 @@
       "taken_evidence": "",
       "title": "Support `ALTER TABLE` to add, drop and rename columns",
       "url": "https://github.com/apache/datafusion-iceberg/issues/172"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "slachiewicz",
+      "author_association": "MEMBER",
+      "comments": 0,
+      "created_at": "2026-12-06T10:13:13Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 1867,
+      "org": "apache",
+      "repo": "datafusion-python",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "Expose the Spark functions `equal_null`, `to_binary`, `try_to_binary`, `encode` and `stack`",
+      "url": "https://github.com/apache/datafusion-python/issues/1867"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "slachiewicz",
+      "author_association": "MEMBER",
+      "comments": 0,
+      "created_at": "2026-12-06T10:13:11Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 1866,
+      "org": "apache",
+      "repo": "datafusion-python",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "Expose `DataFrame.join_asof` and `DataFrame.join_asof_using`",
+      "url": "https://github.com/apache/datafusion-python/issues/1866"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "slachiewicz",
+      "author_association": "MEMBER",
+      "comments": 0,
+      "created_at": "2026-12-06T10:13:09Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 1865,
+      "org": "apache",
+      "repo": "datafusion-python",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "Expose the `timezone` scalar function",
+      "url": "https://github.com/apache/datafusion-python/issues/1865"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "open_pr:#464",
+        "default"
+      ],
+      "assignees": [],
+      "author": "vaidik787",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T05:59:55Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 471,
+      "org": "apache",
+      "repo": "datafusion-spark",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "#464",
+      "title": "signum (and other functions) should accept year-month and day-time INTERVAL arguments",
+      "url": "https://github.com/apache/datafusion-spark/issues/471"
     },
     {
       "acceptance": "medium",
@@ -943,86 +1086,9 @@
       "url": "https://github.com/apache/doris/issues/71464"
     },
     {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default"
-      ],
-      "assignees": [],
-      "author": "savagearts-tech",
-      "author_association": "NONE",
-      "comments": 2,
-      "created_at": "2026-12-05T10:59:54Z",
-      "fix": "high",
-      "fix_reasons": [
-        "title:bug",
-        "body>6000"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 71461,
-      "org": "apache",
-      "repo": "doris",
-      "self_claim": true,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "[Bug] FE deadlock: catalog cache invalidation vs query miss-load — AB-BA lock cycle between AbstractExternalMetaCache monitor and Caffeine bin lock (regression in 4.1.5, introduced by #66717)",
-      "url": "https://github.com/apache/doris/issues/71461"
-    },
-    {
       "acceptance": "blocked",
       "acceptance_reasons": [
         "linked_pr"
-      ],
-      "assignees": [],
-      "author": "khangtruong113",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T09:42:01Z",
-      "fix": "high",
-      "fix_reasons": [
-        "title:[feature"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 71459,
-      "org": "apache",
-      "repo": "doris",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Feature][dbt-doris] Configure automatic range and list partitions in model YAML",
-      "url": "https://github.com/apache/doris/issues/71459"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "khangtruong113",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T09:41:45Z",
-      "fix": "high",
-      "fix_reasons": [
-        "title:[feature"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 71457,
-      "org": "apache",
-      "repo": "doris",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Feature][dbt-doris] Declare physical column nullability in model YAML",
-      "url": "https://github.com/apache/doris/issues/71457"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "label:contributions welcome",
-        "maintainer-filed"
       ],
       "assignees": [],
       "author": "FrankChen021",
@@ -1037,129 +1103,15 @@
         "Contributions Welcome",
         "Flaky test"
       ],
-      "linked_pr": false,
+      "linked_pr": true,
       "number": 21050,
       "org": "apache",
       "repo": "druid",
       "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
       "title": "Flaky test: MultiStageQueryTest.testClusterByNestedVirtualColumnRollup",
       "url": "https://github.com/apache/druid/issues/21050"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "FrankChen021",
-      "author_association": "MEMBER",
-      "comments": 1,
-      "created_at": "2026-12-05T07:21:53Z",
-      "fix": "high",
-      "fix_reasons": [
-        "label:bug",
-        "body>6000"
-      ],
-      "labels": [
-        "Area - Querying",
-        "Bug"
-      ],
-      "linked_pr": false,
-      "number": 21046,
-      "org": "apache",
-      "repo": "druid",
-      "self_claim": false,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "Historical JVM crashes with SIGSEGV after a query timeout: segment references are released before cancelled workers stop",
-      "url": "https://github.com/apache/druid/issues/21046"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "FrankChen021",
-      "author_association": "MEMBER",
-      "comments": 1,
-      "created_at": "2026-12-05T06:26:26Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [
-        "Contributions Welcome",
-        "Feature/Change Description"
-      ],
-      "linked_pr": true,
-      "number": 21045,
-      "org": "apache",
-      "repo": "druid",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "Web console: allow collapsing/expanding JSON nodes in JSON viewers",
-      "url": "https://github.com/apache/druid/issues/21045"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "lingyicute",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T14:07:56Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [
-        "component/need-triage",
-        "type/need-triage"
-      ],
-      "linked_pr": true,
-      "number": 16672,
-      "org": "apache",
-      "repo": "dubbo",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Bug] PathUtils.buildPath drops repeated path segments",
-      "url": "https://github.com/apache/dubbo/issues/16672"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "yiwenmu1",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T14:02:39Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [
-        "component/need-triage",
-        "type/need-triage"
-      ],
-      "linked_pr": true,
-      "number": 16670,
-      "org": "apache",
-      "repo": "dubbo",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Bug] DateUtils.parse shifts local timestamps during daylight saving time",
-      "url": "https://github.com/apache/dubbo/issues/16670"
     },
     {
       "acceptance": "blocked",
@@ -1186,134 +1138,6 @@
       "taken_evidence": "#1653",
       "title": "[Bug] 泛化调用通过 Dubbo/Hessian2 将 Java `char` 参数误传为整数",
       "url": "https://github.com/apache/dubbo-admin/issues/1669"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "open_pr:#1617",
-        "default"
-      ],
-      "assignees": [],
-      "author": "Qiao-yq",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T09:22:59Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 1666,
-      "org": "apache",
-      "repo": "dubbo-admin",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "#1617",
-      "title": "Restore versioned AI page context collection and preview",
-      "url": "https://github.com/apache/dubbo-admin/issues/1666"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "open_pr:#3938",
-        "default"
-      ],
-      "assignees": [],
-      "author": "AsperforMias",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T12:22:29Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 3935,
-      "org": "apache",
-      "repo": "dubbo-go",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "#3938",
-      "title": "[Bug]: A Triple consumer panics when a Dubbo Java POJO service throws an exception",
-      "url": "https://github.com/apache/dubbo-go/issues/3935"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "open_pr:#3936",
-        "default"
-      ],
-      "assignees": [],
-      "author": "AsperforMias",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T12:22:26Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 3934,
-      "org": "apache",
-      "repo": "dubbo-go",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "#3936",
-      "title": "[Bug]: Dubbo Java 3.3 consumers cannot read errors from a dubbo-go provider over the Dubbo protocol",
-      "url": "https://github.com/apache/dubbo-go/issues/3934"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default"
-      ],
-      "assignees": [],
-      "author": "AsperforMias",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T12:08:50Z",
-      "fix": "high",
-      "fix_reasons": [
-        "title:[feature"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 3933,
-      "org": "apache",
-      "repo": "dubbo-go",
-      "self_claim": false,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "[Feature]: Count provider rate-limit rejections in provider metrics, as Dubbo Java does",
-      "url": "https://github.com/apache/dubbo-go/issues/3933"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default"
-      ],
-      "assignees": [],
-      "author": "lizining1231",
-      "author_association": "CONTRIBUTOR",
-      "comments": 1,
-      "created_at": "2026-12-05T08:13:37Z",
-      "fix": "high",
-      "fix_reasons": [
-        "title:proposal"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 3930,
-      "org": "apache",
-      "repo": "dubbo-go",
-      "self_claim": false,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "[Proposal] Avoid Redundant Buffer Growth When Receiving Length-Prefixed Triple Messages to Reduce Memory Usage",
-      "url": "https://github.com/apache/dubbo-go/issues/3930"
     },
     {
       "acceptance": "blocked",
@@ -1372,24 +1196,27 @@
         "default"
       ],
       "assignees": [],
-      "author": "CarolDestiny",
+      "author": "qqeasonchen",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T10:49:11Z",
-      "fix": "medium",
+      "created_at": "2026-12-06T13:59:47Z",
+      "fix": "high",
       "fix_reasons": [
-        "title:bug"
+        "label:bug",
+        "body>6000"
       ],
-      "labels": [],
+      "labels": [
+        "bug"
+      ],
       "linked_pr": false,
-      "number": 58,
+      "number": 5459,
       "org": "apache",
-      "repo": "dubbo-net",
+      "repo": "eventmesh",
       "self_claim": false,
-      "taken": "free",
+      "taken": "skipped",
       "taken_evidence": "",
-      "title": "[Bug]: Correct Provider discovery lifecycle races in PR 48",
-      "url": "https://github.com/apache/dubbo-net/issues/58"
+      "title": "[Bug] TenantQuotaManager leaks per-key usage, allows negative gauges and double release",
+      "url": "https://github.com/apache/eventmesh/issues/5459"
     },
     {
       "acceptance": "medium",
@@ -1397,24 +1224,26 @@
         "default"
       ],
       "assignees": [],
-      "author": "CarolDestiny",
+      "author": "qqeasonchen",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T10:43:42Z",
+      "created_at": "2026-12-06T13:59:44Z",
       "fix": "medium",
       "fix_reasons": [
-        "title:bug"
+        "label:bug"
       ],
-      "labels": [],
+      "labels": [
+        "bug"
+      ],
       "linked_pr": false,
-      "number": 57,
+      "number": 5458,
       "org": "apache",
-      "repo": "dubbo-net",
+      "repo": "eventmesh",
       "self_claim": false,
       "taken": "free",
       "taken_evidence": "",
-      "title": "[Bug]: Failed HTTP/JSON metadata checks retain ZooKeeper watch routes",
-      "url": "https://github.com/apache/dubbo-net/issues/57"
+      "title": "[Bug] Bound HTTP request bodies instead of trusting the Content-Length header",
+      "url": "https://github.com/apache/eventmesh/issues/5458"
     },
     {
       "acceptance": "medium",
@@ -1422,24 +1251,26 @@
         "default"
       ],
       "assignees": [],
-      "author": "CarolDestiny",
+      "author": "qqeasonchen",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T10:43:39Z",
+      "created_at": "2026-12-06T13:59:40Z",
       "fix": "medium",
       "fix_reasons": [
-        "title:bug"
+        "label:bug"
       ],
-      "labels": [],
+      "labels": [
+        "bug"
+      ],
       "linked_pr": false,
-      "number": 56,
+      "number": 5457,
       "org": "apache",
-      "repo": "dubbo-net",
+      "repo": "eventmesh",
       "self_claim": false,
       "taken": "free",
       "taken_evidence": "",
-      "title": "[Bug]: Canceling a discovery wait can discard a newer provider result",
-      "url": "https://github.com/apache/dubbo-net/issues/56"
+      "title": "[Bug] ACL rules are action-blind: AclFilter always matches with a null action",
+      "url": "https://github.com/apache/eventmesh/issues/5457"
     },
     {
       "acceptance": "medium",
@@ -1447,24 +1278,26 @@
         "default"
       ],
       "assignees": [],
-      "author": "CarolDestiny",
+      "author": "qqeasonchen",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T10:43:36Z",
+      "created_at": "2026-12-06T13:59:36Z",
       "fix": "medium",
       "fix_reasons": [
-        "title:bug"
+        "label:bug"
       ],
-      "labels": [],
+      "labels": [
+        "bug"
+      ],
       "linked_pr": false,
-      "number": 55,
+      "number": 5456,
       "org": "apache",
-      "repo": "dubbo-net",
+      "repo": "eventmesh",
       "self_claim": false,
       "taken": "free",
       "taken_evidence": "",
-      "title": "[Bug]: ZooKeeper watch recovery can stall after reconnect attempts are exhausted",
-      "url": "https://github.com/apache/dubbo-net/issues/55"
+      "title": "[Bug] SignatureVerifierFilter does not cover the payload and accepts replays",
+      "url": "https://github.com/apache/eventmesh/issues/5456"
     },
     {
       "acceptance": "medium",
@@ -1472,24 +1305,406 @@
         "default"
       ],
       "assignees": [],
-      "author": "da-daken",
+      "author": "qqeasonchen",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T08:35:03Z",
+      "created_at": "2026-12-06T13:59:31Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:bug",
+        "body>6000"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5455,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "[Bug] Derive the ACL principal and quota key from the credential, not from client-supplied emtenantid/clientId",
+      "url": "https://github.com/apache/eventmesh/issues/5455"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:59:26Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:bug",
+        "body>6000"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5454,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "[Bug] Authenticate the agent and session control-plane endpoints",
+      "url": "https://github.com/apache/eventmesh/issues/5454"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:59:23Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:bug",
+        "body>6000"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5453,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "[Bug] Enforce the security gate on every data-plane HTTP endpoint",
+      "url": "https://github.com/apache/eventmesh/issues/5453"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 1,
+      "created_at": "2026-12-06T13:59:19Z",
       "fix": "medium",
       "fix_reasons": [
-        "title:bug"
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5452,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] The shipped runtime never installs a SecurityGate, so every endpoint is unauthenticated",
+      "url": "https://github.com/apache/eventmesh/issues/5452"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:45:38Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5451,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] Agent stream path has no admission control and leaks its session counter",
+      "url": "https://github.com/apache/eventmesh/issues/5451"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:45:36Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5450,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] In-memory storage plugin retains every published event with no retention policy",
+      "url": "https://github.com/apache/eventmesh/issues/5450"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "open_pr:#5462",
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:45:33Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5449,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "#5462",
+      "title": "[Bug] PushService leaks per-client state and never recovers an evicted client",
+      "url": "https://github.com/apache/eventmesh/issues/5449"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:45:26Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": true,
+      "number": 5448,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug] http-fetch agent tool issues unvalidated outbound requests (SSRF)",
+      "url": "https://github.com/apache/eventmesh/issues/5448"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:45:21Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": true,
+      "number": 5447,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug] WeChat source connector parses attacker-controlled XML without XXE protection",
+      "url": "https://github.com/apache/eventmesh/issues/5447"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:45:16Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5446,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] Connector Runtime control plane is unauthenticated and accepts arbitrary connector classes",
+      "url": "https://github.com/apache/eventmesh/issues/5446"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:13:23Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5445,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] Fence connector stop commands with the assignment generation",
+      "url": "https://github.com/apache/eventmesh/issues/5445"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:13:21Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5444,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] Persist connector checkpoints per connector and honor them on restart",
+      "url": "https://github.com/apache/eventmesh/issues/5444"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:13:18Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5443,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] Do not acknowledge HTTP Source webhooks before durable delivery",
+      "url": "https://github.com/apache/eventmesh/issues/5443"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "qqeasonchen",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T13:05:04Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 5442,
+      "org": "apache",
+      "repo": "eventmesh",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] Prevent source checkpoint from advancing past a failed publish",
+      "url": "https://github.com/apache/eventmesh/issues/5442"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "Assertive-xxh",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T08:35:36Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
       ],
       "labels": [],
       "linked_pr": false,
-      "number": 1519,
+      "number": 1521,
       "org": "apache",
       "repo": "flink-agents",
       "self_claim": false,
       "taken": "free",
       "taken_evidence": "",
-      "title": "[Bug] Java prompt cannot be formatted into messages from a Python-launched job",
-      "url": "https://github.com/apache/flink-agents/issues/1519"
+      "title": "[Tech Debt][api][java][python] Embedding model setups handle a blank model differently across providers and languages",
+      "url": "https://github.com/apache/flink-agents/issues/1521"
     },
     {
       "acceptance": "blocked",
@@ -1656,169 +1871,27 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "open_pr:#17266",
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "borinquenkid",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T07:56:30Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": false,
-      "number": 17339,
-      "org": "apache",
-      "repo": "grails-core",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "#17266",
-      "title": "Hibernate 5: property(name) { ... } after a '*' wildcard default is lost",
-      "url": "https://github.com/apache/grails-core/issues/17339"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "hansva"
-      ],
-      "author": "hansva",
-      "author_association": "CONTRIBUTOR",
-      "comments": 1,
-      "created_at": "2026-12-05T09:29:22Z",
-      "fix": "high",
-      "fix_reasons": [
-        "title:[feature"
-      ],
-      "labels": [
-        "Database",
-        "P2"
-      ],
-      "linked_pr": false,
-      "number": 9879,
-      "org": "apache",
-      "repo": "hop",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "hansva",
-      "title": "[Feature Request]: Move DuckDB to a marketplace plugin",
-      "url": "https://github.com/apache/hop/issues/9879"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "voonhous"
-      ],
-      "author": "voonhous",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T11:02:32Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 21104,
-      "org": "apache",
-      "repo": "hudi",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "voonhous",
-      "title": "[BUG] record index initialization fails on a METADATA_ONLY bootstrapped table: cannot parse the bootstrap instant time",
-      "url": "https://github.com/apache/hudi/issues/21104"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "voonhous"
-      ],
-      "author": "voonhous",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T09:36:17Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 21102,
-      "org": "apache",
-      "repo": "hudi",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "voonhous",
-      "title": "[BUG] spark: expression index on a METADATA_ONLY bootstrapped table is built from skeleton files and drops rows",
-      "url": "https://github.com/apache/hudi/issues/21102"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
         "linked_pr"
       ],
       "assignees": [],
-      "author": "slfan1989",
+      "author": "Indian-boult",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-06T02:21:20Z",
-      "fix": "high",
+      "created_at": "2026-12-06T12:19:05Z",
+      "fix": "medium",
       "fix_reasons": [
-        "label:feature"
+        "default"
       ],
-      "labels": [
-        "feature"
-      ],
+      "labels": [],
       "linked_pr": true,
-      "number": 1115,
+      "number": 21116,
       "org": "apache",
-      "repo": "hudi-rs",
+      "repo": "hudi",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "perf(core): skip unused log batches during position-based gather",
-      "url": "https://github.com/apache/hudi-rs/issues/1115"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "slfan1989",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-06T01:56:23Z",
-      "fix": "high",
-      "fix_reasons": [
-        "label:feature"
-      ],
-      "labels": [
-        "feature"
-      ],
-      "linked_pr": true,
-      "number": 1113,
-      "org": "apache",
-      "repo": "hudi-rs",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "perf(core): reuse known file sizes during parquet footer pruning",
-      "url": "https://github.com/apache/hudi-rs/issues/1113"
+      "title": "MOR change feed reports a delete that lost the event time merge, so CDC consumers delete a row that still exists",
+      "url": "https://github.com/apache/hudi/issues/21116"
     },
     {
       "acceptance": "blocked",
@@ -1828,8 +1901,8 @@
       "assignees": [],
       "author": "yihua",
       "author_association": "CONTRIBUTOR",
-      "comments": 1,
-      "created_at": "2026-12-06T01:20:01Z",
+      "comments": 0,
+      "created_at": "2026-12-06T09:00:37Z",
       "fix": "high",
       "fix_reasons": [
         "label:performance"
@@ -1839,40 +1912,259 @@
         "rust"
       ],
       "linked_pr": true,
-      "number": 1111,
+      "number": 1125,
       "org": "apache",
       "repo": "hudi-rs",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "Record index lookups decode every shard on one thread",
-      "url": "https://github.com/apache/hudi-rs/issues/1111"
+      "title": "A read fetches the latest commit's metadata several times",
+      "url": "https://github.com/apache/hudi-rs/issues/1125"
     },
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "open_pr:#19331",
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "slfan1989",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T08:40:10Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:feature"
+      ],
+      "labels": [
+        "feature"
+      ],
+      "linked_pr": true,
+      "number": 1124,
+      "org": "apache",
+      "repo": "hudi-rs",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "perf(core): read commit metadata concurrently during timeline archival",
+      "url": "https://github.com/apache/hudi-rs/issues/1124"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "slfan1989",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T07:11:29Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:feature"
+      ],
+      "labels": [
+        "feature"
+      ],
+      "linked_pr": true,
+      "number": 1122,
+      "org": "apache",
+      "repo": "hudi-rs",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "perf(core): avoid per-key allocation when writing bloom filters",
+      "url": "https://github.com/apache/hudi-rs/issues/1122"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
         "default"
       ],
       "assignees": [],
-      "author": "Neuw84",
+      "author": "yihua",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T10:57:34Z",
+      "created_at": "2026-12-06T06:21:55Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug",
+        "rust"
+      ],
+      "linked_pr": false,
+      "number": 1121,
+      "org": "apache",
+      "repo": "hudi-rs",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "HFile writer splits one key's entries across data blocks, unlike the Java writer",
+      "url": "https://github.com/apache/hudi-rs/issues/1121"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "yihua",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T06:21:53Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug",
+        "rust"
+      ],
+      "linked_pr": false,
+      "number": 1120,
+      "org": "apache",
+      "repo": "hudi-rs",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "HFileReader::lookup_records returns the first copy of a duplicated key",
+      "url": "https://github.com/apache/hudi-rs/issues/1120"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "yihua",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T06:21:52Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:performance"
+      ],
+      "labels": [
+        "performance",
+        "rust"
+      ],
+      "linked_pr": false,
+      "number": 1119,
+      "org": "apache",
+      "repo": "hudi-rs",
+      "self_claim": false,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "HFile base file reads copy every record of a window before applying the key predicate",
+      "url": "https://github.com/apache/hudi-rs/issues/1119"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "yihua",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T06:21:50Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug",
+        "rust"
+      ],
+      "linked_pr": false,
+      "number": 1118,
+      "org": "apache",
+      "repo": "hudi-rs",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "A filter built without Filter::new can panic on an empty value list",
+      "url": "https://github.com/apache/hudi-rs/issues/1118"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "ting668",
+      "author_association": "NONE",
+      "comments": 1,
+      "created_at": "2026-12-06T05:31:27Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 3504,
+      "org": "apache",
+      "repo": "hugegraph",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] WITH/WHERE variable expressions: alias inside an IN list reads as null, alias comparison and property list throw",
+      "url": "https://github.com/apache/hugegraph/issues/3504"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "ting668",
+      "author_association": "NONE",
+      "comments": 1,
+      "created_at": "2026-12-06T05:29:31Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 3503,
+      "org": "apache",
+      "repo": "hugegraph",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] count(*) after multiple disconnected node patterns returns vertices instead of a count",
+      "url": "https://github.com/apache/hugegraph/issues/3503"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "riverandeye",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T12:00:23Z",
       "fix": "medium",
       "fix_reasons": [
         "default"
       ],
       "labels": [],
-      "linked_pr": false,
-      "number": 19333,
+      "linked_pr": true,
+      "number": 2838,
       "org": "apache",
-      "repo": "iceberg",
+      "repo": "iceberg-go",
       "self_claim": false,
       "taken": "open_pr",
-      "taken_evidence": "#19331",
-      "title": "Core: Equality delete on a nested field does not delete rows whose parent struct is null",
-      "url": "https://github.com/apache/iceberg/issues/19333"
+      "taken_evidence": "linked:pr",
+      "title": "REST catalog rejects snapshot-loading-mode values in upper case",
+      "url": "https://github.com/apache/iceberg-go/issues/2838"
     },
     {
       "acceptance": "blocked",
@@ -1927,33 +2219,6 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "open_pr:#2687",
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "slachiewicz",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T09:26:22Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 2826,
-      "org": "apache",
-      "repo": "iceberg-go",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "#2687",
-      "title": "Scan returns null for a non-null struct when none of its projected fields are in the data file",
-      "url": "https://github.com/apache/iceberg-go/issues/2826"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
         "linked_pr"
       ],
       "assignees": [],
@@ -1979,27 +2244,28 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "linked_pr"
+        "open_pr:#3843",
+        "default"
       ],
       "assignees": [],
-      "author": "Zu67",
-      "author_association": "NONE",
+      "author": "ewoodbury",
+      "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T13:32:14Z",
+      "created_at": "2026-12-06T06:25:14Z",
       "fix": "medium",
       "fix_reasons": [
         "default"
       ],
       "labels": [],
-      "linked_pr": true,
-      "number": 4625,
+      "linked_pr": false,
+      "number": 3842,
       "org": "apache",
-      "repo": "iceberg-python",
-      "self_claim": true,
+      "repo": "iceberg-rust",
+      "self_claim": false,
       "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "purge_table raises if a manifest or manifest list was already removed by the catalog",
-      "url": "https://github.com/apache/iceberg-python/issues/4625"
+      "taken_evidence": "#3843",
+      "title": "Arrow reader: support filters on nested fields read as initial-default, and non-null struct defaults",
+      "url": "https://github.com/apache/iceberg-rust/issues/3842"
     },
     {
       "acceptance": "blocked",
@@ -2107,26 +2373,186 @@
         "linked_pr"
       ],
       "assignees": [],
-      "author": "ndw",
-      "author_association": "NONE",
-      "comments": 2,
-      "created_at": "2026-12-05T11:54:29Z",
+      "author": "MohammadMu99",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T07:51:59Z",
       "fix": "medium",
       "fix_reasons": [
         "default"
       ],
-      "labels": [
-        "question"
-      ],
+      "labels": [],
       "linked_pr": true,
-      "number": 4493,
+      "number": 7350,
       "org": "apache",
-      "repo": "jena",
+      "repo": "incubator-kie",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "What namespace is the `datatype` attribute in on a typedLiteral in TriX?",
-      "url": "https://github.com/apache/jena/issues/4493"
+      "title": "Process migration plan: variable rules should be able to change open user task inputs (scope)",
+      "url": "https://github.com/apache/incubator-kie/issues/7350"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "JackieTien97",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T09:20:10Z",
+      "fix": "high",
+      "fix_reasons": [
+        "title:[feature"
+      ],
+      "labels": [
+        "Improvement"
+      ],
+      "linked_pr": false,
+      "number": 19548,
+      "org": "apache",
+      "repo": "iotdb",
+      "self_claim": false,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "[Feature request] [Table model] Support per-device predicate pushdown for mixed FIELD and TAG/ATTRIBUTE (including CAST) predicates",
+      "url": "https://github.com/apache/iotdb/issues/19548"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "ting668",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T12:35:10Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 4499,
+      "org": "apache",
+      "repo": "jena",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] Equality FILTER over UNION branches with disjoint bindings is rewritten into a join and returns rows",
+      "url": "https://github.com/apache/jena/issues/4499"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "ting668",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T12:15:08Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 4498,
+      "org": "apache",
+      "repo": "jena",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] TZ() on an IRI raises Node$NotLiteral instead of a row-level expression error",
+      "url": "https://github.com/apache/jena/issues/4498"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "ting668",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T12:14:10Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 4497,
+      "org": "apache",
+      "repo": "jena",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] A literal bound to a predicate variable aborts BGP reordering with \"Unidentified predicate\"",
+      "url": "https://github.com/apache/jena/issues/4497"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "ting668",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T12:12:56Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 4496,
+      "org": "apache",
+      "repo": "jena",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] A DISTINCT subquery on the right side of a join deduplicates the outer UNION bag",
+      "url": "https://github.com/apache/jena/issues/4496"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "ting668",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T12:11:45Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 4495,
+      "org": "apache",
+      "repo": "jena",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "[Bug] Alternative property path loses its inverse-sequence branch",
+      "url": "https://github.com/apache/jena/issues/4495"
     },
     {
       "acceptance": "blocked",
@@ -2187,139 +2613,6 @@
         "maintainer-filed"
       ],
       "assignees": [],
-      "author": "ramanathan1504",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T12:27:54Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 64,
-      "org": "apache",
-      "repo": "logging-log4j-jakarta",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Document Log4jShutdownOnContextDestroyedListener for isLog4jAutoShutdownDisabled",
-      "url": "https://github.com/apache/logging-log4j-jakarta/issues/64"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "ramanathan1504",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T12:27:08Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 63,
-      "org": "apache",
-      "repo": "logging-log4j-jakarta",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Document Log4jShutdownOnContextDestroyedListener for isLog4jAutoShutdownDisabled",
-      "url": "https://github.com/apache/logging-log4j-jakarta/issues/63"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "ramanathan1504",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T12:07:12Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 4552,
-      "org": "apache",
-      "repo": "logging-log4j2",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "`OnStartupTriggeringPolicy` still rolls a same-JVM file when the creation time has whole-second resolution",
-      "url": "https://github.com/apache/logging-log4j2/issues/4552"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "ramanathan1504",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T12:07:11Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 4551,
-      "org": "apache",
-      "repo": "logging-log4j2",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "`OnStartupTriggeringPolicy` rolls a file created by the same JVM when `createOnDemand=\"true\"`",
-      "url": "https://github.com/apache/logging-log4j2/issues/4551"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "ramanathan1504",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T09:11:50Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [
-        "build",
-        "tests"
-      ],
-      "linked_pr": false,
-      "number": 4550,
-      "org": "apache",
-      "repo": "logging-log4j2",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Java 16+ tests in `log4j-core-test` are skipped in every CI build",
-      "url": "https://github.com/apache/logging-log4j2/issues/4550"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
       "author": "potiuk",
       "author_association": "MEMBER",
       "comments": 0,
@@ -2329,7 +2622,11 @@
         "label:enhancement"
       ],
       "labels": [
+        "capability:platform",
         "enhancement",
+        "family:dev",
+        "family:docs",
+        "family:setup",
         "family:tools",
         "substrate:sandbox"
       ],
@@ -2394,67 +2691,6 @@
       "taken_evidence": "",
       "title": "feat(tools/gitlab): use glab for GitLab operations",
       "url": "https://github.com/apache/magpie/issues/2681"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "potiuk",
-      "author_association": "MEMBER",
-      "comments": 1,
-      "created_at": "2026-12-05T10:59:39Z",
-      "fix": "high",
-      "fix_reasons": [
-        "label:enhancement"
-      ],
-      "labels": [
-        "capability:fix",
-        "enhancement",
-        "family:setup"
-      ],
-      "linked_pr": false,
-      "number": 2670,
-      "org": "apache",
-      "repo": "magpie",
-      "self_claim": false,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "Setup: copy user-scope scripts only from the installed plugin or a verified upstream checkout",
-      "url": "https://github.com/apache/magpie/issues/2670"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "potiuk",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T10:00:21Z",
-      "fix": "high",
-      "fix_reasons": [
-        "label:enhancement"
-      ],
-      "labels": [
-        "capability:intake",
-        "contract:report-store",
-        "enhancement",
-        "family:security"
-      ],
-      "linked_pr": false,
-      "number": 2669,
-      "org": "apache",
-      "repo": "magpie",
-      "self_claim": false,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "Keep release plans in the security tracker's private wiki (release-plan store)",
-      "url": "https://github.com/apache/magpie/issues/2669"
     },
     {
       "acceptance": "high",
@@ -2547,6 +2783,60 @@
       "url": "https://github.com/apache/mahout/issues/1612"
     },
     {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default",
+        "maintainer-filed"
+      ],
+      "assignees": [],
+      "author": "slachiewicz",
+      "author_association": "MEMBER",
+      "comments": 0,
+      "created_at": "2026-12-06T12:12:21Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 14245,
+      "org": "apache",
+      "repo": "maven",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "Offline graph collection treats a POM that was never downloaded as missing and drops its dependencies",
+      "url": "https://github.com/apache/maven/issues/14245"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default",
+        "maintainer-filed"
+      ],
+      "assignees": [],
+      "author": "reda-alaoui",
+      "author_association": "MEMBER",
+      "comments": 0,
+      "created_at": "2026-12-06T13:57:57Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:exception"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 592,
+      "org": "apache",
+      "repo": "maven-build-cache-extension",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "OutOfScopeException when reconciling a cached mojo that injects MavenProject",
+      "url": "https://github.com/apache/maven-build-cache-extension/issues/592"
+    },
+    {
       "acceptance": "blocked",
       "acceptance_reasons": [
         "linked_pr"
@@ -2575,34 +2865,154 @@
       "url": "https://github.com/apache/netbeans/issues/9867"
     },
     {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "yashgoyal0110",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T10:20:05Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:bug"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 22958,
+      "org": "apache",
+      "repo": "nuttx",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug]: libc/netdb: rexec_af() leaves dangling *ahost on failure and clobbers errno on close()",
+      "url": "https://github.com/apache/nuttx/issues/22958"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "yashgoyal0110",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T10:20:04Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:bug"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 22957,
+      "org": "apache",
+      "repo": "nuttx",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug]: libc/netdb: dn_expand() and getoffs() lack pointer loop and labeltype checks",
+      "url": "https://github.com/apache/nuttx/issues/22957"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "shikhabhadoria",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T10:19:32Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:bug"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 22956,
+      "org": "apache",
+      "repo": "nuttx",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug]: libc/misc: bitmap_find_free_region() only checks offsets at multiples of len",
+      "url": "https://github.com/apache/nuttx/issues/22956"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "shikhabhadoria",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T10:19:31Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:bug"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 22955,
+      "org": "apache",
+      "repo": "nuttx",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug]: libc/hex2bin: off-by-one record buffer and endpaddr checks and broken Type 02 segment shift",
+      "url": "https://github.com/apache/nuttx/issues/22955"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "shikhabhadoria",
+      "author_association": "CONTRIBUTOR",
+      "comments": 0,
+      "created_at": "2026-12-06T10:19:29Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:bug"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 22954,
+      "org": "apache",
+      "repo": "nuttx",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug]: libc/locale: catopen/catgets/catclose lack descriptor validation and misparse NLSPATH %t/%c",
+      "url": "https://github.com/apache/nuttx/issues/22954"
+    },
+    {
       "acceptance": "medium",
       "acceptance_reasons": [
         "default"
       ],
       "assignees": [],
-      "author": "xiaoxiang781216",
+      "author": "shikhabhadoria",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-06T01:33:25Z",
+      "created_at": "2026-12-06T10:19:28Z",
       "fix": "medium",
       "fix_reasons": [
         "title:bug"
       ],
-      "labels": [
-        "Arch: arm",
-        "Area: Board support",
-        "OS: Linux",
-        "Type: Bug"
-      ],
+      "labels": [],
       "linked_pr": false,
-      "number": 22948,
+      "number": 22953,
       "org": "apache",
       "repo": "nuttx",
       "self_claim": false,
       "taken": "free",
       "taken_evidence": "",
-      "title": "[BUG] boards/Board.mk:102: target 'stm32_ssd1306.o' given more than once in the same rule",
-      "url": "https://github.com/apache/nuttx/issues/22948"
+      "title": "[Bug]: libc/misc: fnmatch() ignores FNM_PERIOD, FNM_NOESCAPE, FNM_PATHNAME, and bracket negation",
+      "url": "https://github.com/apache/nuttx/issues/22953"
     },
     {
       "acceptance": "blocked",
@@ -2610,99 +3020,28 @@
         "linked_pr"
       ],
       "assignees": [],
-      "author": "yashgoyal0110",
+      "author": "xgbtxy",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T13:49:07Z",
+      "created_at": "2026-12-06T09:37:25Z",
       "fix": "medium",
       "fix_reasons": [
-        "title:bug"
+        "label:bug"
       ],
-      "labels": [],
+      "labels": [
+        "bug",
+        "core",
+        "services/fs"
+      ],
       "linked_pr": true,
-      "number": 22937,
+      "number": 9669,
       "org": "apache",
-      "repo": "nuttx",
+      "repo": "opendal",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "[Bug]: libc/net: getifaddrs() drops and leaks secondary IPv6 addresses and leaves dangling ifa_name and uninitialized netmask/dstaddr pointers",
-      "url": "https://github.com/apache/nuttx/issues/22937"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "yashgoyal0110",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T13:49:05Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 22936,
-      "org": "apache",
-      "repo": "nuttx",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Bug]: libc/misc: idr_alloc() rejects end == 0 when start > 0, skips ID 0 on initial allocation, and reuses higher removed IDs before lower unallocated IDs",
-      "url": "https://github.com/apache/nuttx/issues/22936"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "shikhabhadoria",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T13:43:04Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 22935,
-      "org": "apache",
-      "repo": "nuttx",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Bug]: libc/time: gmtime_r() produces negative H:M:S on pre-1970 timestamps and drifts by 1 day after non-leap century years",
-      "url": "https://github.com/apache/nuttx/issues/22935"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "shikhabhadoria",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T13:43:02Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 22934,
-      "org": "apache",
-      "repo": "nuttx",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Bug]: libc/unistd: getopt() and getopt_long() double-increment optind on long-option errors, reject '-' required arguments, and read past argc",
-      "url": "https://github.com/apache/nuttx/issues/22934"
+      "title": "Streaming glob listings silently drop directory symlinks for directory-matching patterns",
+      "url": "https://github.com/apache/opendal/issues/9669"
     },
     {
       "acceptance": "blocked",
@@ -2736,111 +3075,6 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "open_pr:#376",
-        "label:needs-triage"
-      ],
-      "assignees": [],
-      "author": "cliftonc",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T08:52:42Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [
-        "needs-triage"
-      ],
-      "linked_pr": false,
-      "number": 375,
-      "org": "apache",
-      "repo": "ossie-converters",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "#376",
-      "title": "New converter: drizzle-cube",
-      "url": "https://github.com/apache/ossie-converters/issues/375"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default"
-      ],
-      "assignees": [],
-      "author": "romaaurora787",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T10:58:52Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 696,
-      "org": "apache",
-      "repo": "ozhera",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "llm.model fallback of gpt-5 stops working on 11 Dec",
-      "url": "https://github.com/apache/ozhera/issues/696"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "thswlsqls",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T10:20:29Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:bug"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 11707,
-      "org": "apache",
-      "repo": "paimon",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Bug] expire_snapshots procedures ignore consumer.changelog-only",
-      "url": "https://github.com/apache/paimon/issues/11707"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "shortwinds",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T07:11:51Z",
-      "fix": "high",
-      "fix_reasons": [
-        "label:enhancement"
-      ],
-      "labels": [
-        "enhancement"
-      ],
-      "linked_pr": true,
-      "number": 11703,
-      "org": "apache",
-      "repo": "paimon",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Feature] Speed up schema alignment for wide Arrow batches",
-      "url": "https://github.com/apache/paimon/issues/11703"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
         "linked_pr"
       ],
       "assignees": [],
@@ -2869,24 +3103,24 @@
         "linked_pr"
       ],
       "assignees": [],
-      "author": "slfan1989",
-      "author_association": "CONTRIBUTOR",
+      "author": "RanP0Earnix",
+      "author_association": "NONE",
       "comments": 0,
-      "created_at": "2026-12-05T05:23:31Z",
+      "created_at": "2026-12-06T10:29:15Z",
       "fix": "medium",
       "fix_reasons": [
-        "title:bug"
+        "default"
       ],
       "labels": [],
       "linked_pr": true,
-      "number": 1590,
+      "number": 4023,
       "org": "apache",
-      "repo": "paimon-rust",
+      "repo": "parquet-java",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "[Bug] DataFusion silently ignores conflict clauses in partition overwrite and UPDATE",
-      "url": "https://github.com/apache/paimon-rust/issues/1590"
+      "title": "Row group is silently skipped when column chunks are not laid out in schema order",
+      "url": "https://github.com/apache/parquet-java/issues/4023"
     },
     {
       "acceptance": "medium",
@@ -2917,8 +3151,35 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "claimed:Deepam02",
-        "label:good first issue"
+        "claimed:Subham-KRLX",
+        "default"
+      ],
+      "assignees": [],
+      "author": "Subham-KRLX",
+      "author_association": "CONTRIBUTOR",
+      "comments": 1,
+      "created_at": "2026-12-06T09:05:54Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": false,
+      "number": 6360,
+      "org": "apache",
+      "repo": "polaris",
+      "self_claim": false,
+      "taken": "claimed",
+      "taken_evidence": "Subham-KRLX",
+      "title": "Table/view grant in a missing namespace returns \"CatalogRole not found\" for an existing catalog role",
+      "url": "https://github.com/apache/polaris/issues/6360"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
       ],
       "assignees": [],
       "author": "adutra",
@@ -2932,40 +3193,90 @@
       "labels": [
         "good first issue"
       ],
-      "linked_pr": false,
+      "linked_pr": true,
       "number": 6352,
       "org": "apache",
       "repo": "polaris",
       "self_claim": false,
-      "taken": "claimed",
-      "taken_evidence": "Deepam02",
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
       "title": "Add the blog to the Community section of the website, so that it appears in the sidebar",
       "url": "https://github.com/apache/polaris/issues/6352"
     },
     {
-      "acceptance": "medium",
+      "acceptance": "blocked",
       "acceptance_reasons": [
-        "default"
+        "linked_pr"
       ],
       "assignees": [],
-      "author": "logesh-motorq",
+      "author": "Reason07",
       "author_association": "NONE",
       "comments": 0,
-      "created_at": "2026-12-05T09:30:10Z",
+      "created_at": "2026-12-06T10:08:10Z",
       "fix": "medium",
       "fix_reasons": [
-        "default"
+        "title:bug"
       ],
       "labels": [],
-      "linked_pr": false,
-      "number": 517,
+      "linked_pr": true,
+      "number": 13904,
       "org": "apache",
-      "repo": "pulsar-client-node",
+      "repo": "seatunnel",
       "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Bump @mapbox/node-pre-gyp to v3 once it supports tar 8 (fixes npm audit advisories)",
-      "url": "https://github.com/apache/pulsar-client-node/issues/517"
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug][Transform-V2][SQL] Regex functions fail on NULL required arguments",
+      "url": "https://github.com/apache/seatunnel/issues/13904"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "Reason07",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T10:07:51Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:bug"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 13903,
+      "org": "apache",
+      "repo": "seatunnel",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug][Transform-V2][Split] Split reads the wrong column after an input schema change",
+      "url": "https://github.com/apache/seatunnel/issues/13903"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "SEPURI-SAI-KRISHNA",
+      "author_association": "COLLABORATOR",
+      "comments": 1,
+      "created_at": "2026-12-06T07:10:50Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:bug"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 13901,
+      "org": "apache",
+      "repo": "seatunnel",
+      "self_claim": true,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[Bug][E2E] IcebergFlinkRecoveryIT fails when Flink starts a periodic checkpoint during the test",
+      "url": "https://github.com/apache/seatunnel/issues/13901"
     },
     {
       "acceptance": "blocked",
@@ -3047,55 +3358,31 @@
       "url": "https://github.com/apache/seatunnel/issues/13891"
     },
     {
-      "acceptance": "medium",
+      "acceptance": "blocked",
       "acceptance_reasons": [
-        "default",
-        "maintainer-filed"
+        "linked_pr"
       ],
       "assignees": [],
-      "author": "SEPURI-SAI-KRISHNA",
-      "author_association": "COLLABORATOR",
-      "comments": 2,
-      "created_at": "2026-12-05T12:16:22Z",
-      "fix": "high",
-      "fix_reasons": [
-        "title:[feature"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 13888,
-      "org": "apache",
-      "repo": "seatunnel",
-      "self_claim": true,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "[Feature][Connector-V2] Marketo Source Connector (Bulk Extract)",
-      "url": "https://github.com/apache/seatunnel/issues/13888"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default"
-      ],
-      "assignees": [],
-      "author": "yiwenmu1",
-      "author_association": "NONE",
+      "author": "jiayuasu",
+      "author_association": "MEMBER",
       "comments": 0,
-      "created_at": "2026-12-05T14:03:14Z",
+      "created_at": "2026-12-06T08:32:35Z",
       "fix": "medium",
       "fix_reasons": [
         "default"
       ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 40595,
+      "labels": [
+        "API breaking change"
+      ],
+      "linked_pr": true,
+      "number": 3635,
       "org": "apache",
-      "repo": "shardingsphere",
+      "repo": "sedona",
       "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "MOD table sharding with stop-offset skips matching rows in BETWEEN queries",
-      "url": "https://github.com/apache/shardingsphere/issues/40595"
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "Remove use_spheroid from ST_KNN on geometries",
+      "url": "https://github.com/apache/sedona/issues/3635"
     },
     {
       "acceptance": "blocked",
@@ -3103,76 +3390,103 @@
         "linked_pr"
       ],
       "assignees": [],
-      "author": "fusenning119",
+      "author": "jiayuasu",
+      "author_association": "MEMBER",
+      "comments": 0,
+      "created_at": "2026-12-06T07:52:33Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": true,
+      "number": 3634,
+      "org": "apache",
+      "repo": "sedona",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "ST_KNN with use_spheroid = true can return a farther neighbor across the antimeridian, and its index search measures every object",
+      "url": "https://github.com/apache/sedona/issues/3634"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "jiayuasu",
+      "author_association": "MEMBER",
+      "comments": 0,
+      "created_at": "2026-12-06T06:27:11Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug"
+      ],
+      "linked_pr": true,
+      "number": 3632,
+      "org": "apache",
+      "repo": "sedona",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "Partitioned KNN join returns the same object more than once for a query when objects are not points",
+      "url": "https://github.com/apache/sedona/issues/3632"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "Sean-Walker0",
       "author_association": "CONTRIBUTOR",
       "comments": 1,
-      "created_at": "2026-12-05T12:54:17Z",
+      "created_at": "2026-12-06T09:18:29Z",
       "fix": "medium",
       "fix_reasons": [
         "title:bug"
       ],
       "labels": [],
       "linked_pr": true,
-      "number": 8909,
+      "number": 8919,
       "org": "apache",
       "repo": "shenyu",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "[BUG] AI Request Transformer drops rewritten request headers",
-      "url": "https://github.com/apache/shenyu/issues/8909"
+      "title": "[BUG] Logging plugins fail with NullPointerException when a rule sets keyword without maskStatus",
+      "url": "https://github.com/apache/shenyu/issues/8919"
     },
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "open_pr:#8907",
-        "default"
+        "linked_pr"
       ],
       "assignees": [],
-      "author": "imDwAaY",
+      "author": "kayodeo1",
       "author_association": "CONTRIBUTOR",
-      "comments": 1,
-      "created_at": "2026-12-05T10:39:21Z",
+      "comments": 0,
+      "created_at": "2026-12-06T10:48:15Z",
       "fix": "medium",
       "fix_reasons": [
-        "default"
+        "title:bug"
       ],
       "labels": [],
-      "linked_pr": false,
-      "number": 8906,
+      "linked_pr": true,
+      "number": 2988,
       "org": "apache",
-      "repo": "shenyu",
+      "repo": "shiro",
       "self_claim": false,
       "taken": "open_pr",
-      "taken_evidence": "#8907",
-      "title": "[Implement][#8050] Semantic response matching over the exact AI response cache",
-      "url": "https://github.com/apache/shenyu/issues/8906"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "open_pr:#8907",
-        "default"
-      ],
-      "assignees": [],
-      "author": "imDwAaY",
-      "author_association": "CONTRIBUTOR",
-      "comments": 5,
-      "created_at": "2026-12-05T10:39:17Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 8905,
-      "org": "apache",
-      "repo": "shenyu",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "#8907",
-      "title": "[Design][#8050] Semantic response matching over the exact AI response cache",
-      "url": "https://github.com/apache/shenyu/issues/8905"
+      "taken_evidence": "linked:pr",
+      "title": "[Bug] IpAddressMatcher accepts a mask longer than the address",
+      "url": "https://github.com/apache/shiro/issues/2988"
     },
     {
       "acceptance": "medium",
@@ -3180,24 +3494,49 @@
         "default"
       ],
       "assignees": [],
-      "author": "imDwAaY",
+      "author": "serhiy-bzhezytskyy",
       "author_association": "CONTRIBUTOR",
-      "comments": 2,
-      "created_at": "2026-12-05T10:39:12Z",
-      "fix": "high",
+      "comments": 0,
+      "created_at": "2026-12-06T10:43:09Z",
+      "fix": "medium",
       "fix_reasons": [
-        "title:proposal"
+        "default"
       ],
       "labels": [],
       "linked_pr": false,
-      "number": 8904,
+      "number": 206,
       "org": "apache",
-      "repo": "shenyu",
+      "repo": "solr-orbit",
       "self_claim": false,
-      "taken": "skipped",
+      "taken": "free",
       "taken_evidence": "",
-      "title": "[Proposal][#8050] Opt-in semantic response matching over the exact AI response cache",
-      "url": "https://github.com/apache/shenyu/issues/8904"
+      "title": "Open converter and runtime pull requests: what each does and the order they stack",
+      "url": "https://github.com/apache/solr-orbit/issues/206"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "SEPURI-SAI-KRISHNA",
+      "author_association": "CONTRIBUTOR",
+      "comments": 1,
+      "created_at": "2026-12-06T07:31:16Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:fails"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 47002,
+      "org": "apache",
+      "repo": "superset",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "Creating an alert or report with Log retention \"None\" fails with \"Value must be greater than 0\"",
+      "url": "https://github.com/apache/superset/issues/47002"
     },
     {
       "acceptance": "blocked",
@@ -3283,108 +3622,6 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "SEPURI-SAI-KRISHNA",
-      "author_association": "CONTRIBUTOR",
-      "comments": 1,
-      "created_at": "2026-12-05T13:47:07Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 46977,
-      "org": "apache",
-      "repo": "superset",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "Database.execute_async() reports total_execution_time_ms 1000 times too large",
-      "url": "https://github.com/apache/superset/issues/46977"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "SEPURI-SAI-KRISHNA",
-      "author_association": "CONTRIBUTOR",
-      "comments": 1,
-      "created_at": "2026-12-05T12:19:29Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:fails"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 46975,
-      "org": "apache",
-      "repo": "superset",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "SQL Lab CTAS with no table name fails with 500",
-      "url": "https://github.com/apache/superset/issues/46975"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "ayushbuilds-code",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T11:48:00Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 46972,
-      "org": "apache",
-      "repo": "superset",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "fix(excel): sanitize_sheet_name exceeds 31 UTF-16 code units for titles with emojis",
-      "url": "https://github.com/apache/superset/issues/46972"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "sadpandajoe",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T06:48:52Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:fails"
-      ],
-      "labels": [
-        "ai:fix-master"
-      ],
-      "linked_pr": true,
-      "number": 46961,
-      "org": "apache",
-      "repo": "superset",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "mypy full-tree check fails on master: \"int\"/\"UUID\" has no attribute \"in_\" in daos/security.py and canvas/apply_ops.py",
-      "url": "https://github.com/apache/superset/issues/46961"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
         "assigned"
       ],
       "assignees": [
@@ -3410,144 +3647,36 @@
       "url": "https://github.com/apache/texera/issues/9909"
     },
     {
-      "acceptance": "blocked",
+      "acceptance": "medium",
       "acceptance_reasons": [
-        "assigned"
+        "default"
       ],
-      "assignees": [
-        "aglinxinyuan"
-      ],
-      "author": "aglinxinyuan",
+      "assignees": [],
+      "author": "ColinLeeo",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T06:08:50Z",
-      "fix": "medium",
+      "created_at": "2026-12-06T06:55:53Z",
+      "fix": "high",
       "fix_reasons": [
-        "default"
+        "label:performance"
       ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 9904,
-      "org": "apache",
-      "repo": "texera",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "aglinxinyuan",
-      "title": "Share ordered ng-zorro import lists across standalone components",
-      "url": "https://github.com/apache/texera/issues/9904"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
+      "labels": [
+        "performance"
       ],
-      "assignees": [
-        "aglinxinyuan"
-      ],
-      "author": "aglinxinyuan",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T05:23:10Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 9902,
-      "org": "apache",
-      "repo": "texera",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "aglinxinyuan",
-      "title": "Remove frontend code that nothing reads",
-      "url": "https://github.com/apache/texera/issues/9902"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "aglinxinyuan"
-      ],
-      "author": "aglinxinyuan",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T05:08:27Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 9899,
-      "org": "apache",
-      "repo": "texera",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "aglinxinyuan",
-      "title": "Share backport routing, labeling and approval helpers",
-      "url": "https://github.com/apache/texera/issues/9899"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "alitheg"
-      ],
-      "author": "1996fanrui",
-      "author_association": "MEMBER",
-      "comments": 1,
-      "created_at": "2026-12-05T11:19:36Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": true,
-      "number": 1945,
-      "org": "apache",
-      "repo": "tooling-trusted-releases",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "alitheg",
-      "title": "Archiving an imported release reports false leftovers and leaves an empty version directory",
-      "url": "https://github.com/apache/tooling-trusted-releases/issues/1945"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "alitheg"
-      ],
-      "author": "1996fanrui",
-      "author_association": "MEMBER",
-      "comments": 1,
-      "created_at": "2026-12-05T11:19:34Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
       "linked_pr": false,
-      "number": 1944,
+      "number": 1194,
       "org": "apache",
-      "repo": "tooling-trusted-releases",
-      "self_claim": true,
-      "taken": "assigned",
-      "taken_evidence": "alitheg",
-      "title": "Allow other project mailing lists (e.g. user-zh@) as announce recipients",
-      "url": "https://github.com/apache/tooling-trusted-releases/issues/1944"
+      "repo": "tsfile",
+      "self_claim": false,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "perf(cpp): skip full SPRINTZ blocks without unpacking or reconstructing values",
+      "url": "https://github.com/apache/tsfile/issues/1194"
     },
     {
-      "acceptance": "high",
+      "acceptance": "blocked",
       "acceptance_reasons": [
-        "label:needs-triage"
+        "linked_pr"
       ],
       "assignees": [],
       "author": "tangyixuan01",
@@ -3562,20 +3691,20 @@
         "needs-triage",
         "type: bug"
       ],
-      "linked_pr": false,
+      "linked_pr": true,
       "number": 21142,
       "org": "apache",
       "repo": "tvm",
       "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
       "title": "[Bug][Relax][ONNX] Min rejects broadcasting a singleton dimension to a zero extent",
       "url": "https://github.com/apache/tvm/issues/21142"
     },
     {
-      "acceptance": "high",
+      "acceptance": "blocked",
       "acceptance_reasons": [
-        "label:needs-triage"
+        "linked_pr"
       ],
       "assignees": [],
       "author": "tangyixuan01",
@@ -3590,40 +3719,15 @@
         "needs-triage",
         "type: bug"
       ],
-      "linked_pr": false,
+      "linked_pr": true,
       "number": 21141,
       "org": "apache",
       "repo": "tvm",
       "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
       "title": "[Bug][Relax][ONNX] Equal on shape values imports as a wrong bool constant",
       "url": "https://github.com/apache/tvm/issues/21141"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default"
-      ],
-      "assignees": [],
-      "author": "sasmith-14",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T07:40:55Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 919,
-      "org": "apache",
-      "repo": "wayang",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Empty input breaks global aggregates: Spark throws, SQL COUNT(*) returns no row",
-      "url": "https://github.com/apache/wayang/issues/919"
     },
     {
       "acceptance": "blocked",
@@ -3709,68 +3813,6 @@
       "taken_evidence": "",
       "title": "Add a command to list cron triggers across all Workers in an account",
       "url": "https://github.com/cloudflare/cf/issues/910"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default"
-      ],
-      "assignees": [],
-      "author": "OmerFarukOruc",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T12:16:11Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [
-        "effort:high"
-      ],
-      "linked_pr": false,
-      "number": 36120,
-      "org": "cloudflare",
-      "repo": "cloudflare-docs",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Clarify D1 filtered export behavior, billed reads, and batch result size",
-      "url": "https://github.com/cloudflare/cloudflare-docs/issues/36120"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "irvinebroque",
-        "nevikashah",
-        "rianvdm",
-        "vy-ton"
-      ],
-      "author": "eagleeye121alpha",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T05:29:08Z",
-      "fix": "low",
-      "fix_reasons": [
-        "label:documentation"
-      ],
-      "labels": [
-        "content:edit",
-        "documentation",
-        "effort:high",
-        "product:workers"
-      ],
-      "linked_pr": false,
-      "number": 36119,
-      "org": "cloudflare",
-      "repo": "cloudflare-docs",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "irvinebroque,nevikashah,rianvdm,vy-ton",
-      "title": "[Workers Logs] Clarify the invocation log field contract",
-      "url": "https://github.com/cloudflare/cloudflare-docs/issues/36119"
     },
     {
       "acceptance": "medium",
@@ -3904,112 +3946,6 @@
         "default"
       ],
       "assignees": [],
-      "author": "yukiharada1228",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T13:26:27Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 108,
-      "org": "cloudflare",
-      "repo": "langchain-cloudflare",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Exploring collaboration on a TypeScript counterpart for LangChain.js and LangGraph",
-      "url": "https://github.com/cloudflare/langchain-cloudflare/issues/108"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "AhmedElBanna80",
-      "author_association": "CONTRIBUTOR",
-      "comments": 2,
-      "created_at": "2026-12-05T09:35:26Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": true,
-      "number": 5132,
-      "org": "cloudflare",
-      "repo": "vinext",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "App Router renders the full not-found page for subresource requests to unmatched paths",
-      "url": "https://github.com/cloudflare/vinext/issues/5132"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "AhmedElBanna80",
-      "author_association": "CONTRIBUTOR",
-      "comments": 2,
-      "created_at": "2026-12-05T09:35:25Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": true,
-      "number": 5131,
-      "org": "cloudflare",
-      "repo": "vinext",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "Nitro: outputFileTracingIncludes / outputFileTracingExcludes are ignored, so externals ship incomplete",
-      "url": "https://github.com/cloudflare/vinext/issues/5131"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "AhmedElBanna80",
-      "author_association": "CONTRIBUTOR",
-      "comments": 2,
-      "created_at": "2026-12-05T09:35:16Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": true,
-      "number": 5130,
-      "org": "cloudflare",
-      "repo": "vinext",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "Fetch server action redirects answer 303 in the ordinary case; Next.js answers 200",
-      "url": "https://github.com/cloudflare/vinext/issues/5130"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default"
-      ],
-      "assignees": [],
       "author": "willie",
       "author_association": "NONE",
       "comments": 0,
@@ -4030,54 +3966,29 @@
       "url": "https://github.com/cloudflare/workerd/issues/9030"
     },
     {
-      "acceptance": "medium",
+      "acceptance": "blocked",
       "acceptance_reasons": [
-        "default"
+        "repo:Vouch gate: only write-access users or people listed in .github/VOUCHED.td may open PRs"
       ],
       "assignees": [],
-      "author": "Maysio7",
+      "author": "clem-pxp",
       "author_association": "NONE",
       "comments": 0,
-      "created_at": "2026-12-05T08:00:32Z",
+      "created_at": "2026-12-06T08:28:47Z",
       "fix": "medium",
       "fix_reasons": [
-        "default"
+        "title:bug"
       ],
       "labels": [],
       "linked_pr": false,
-      "number": 9028,
+      "number": 17407,
       "org": "cloudflare",
-      "repo": "workerd",
-      "self_claim": false,
-      "taken": "free",
+      "repo": "workers-sdk",
+      "self_claim": true,
+      "taken": "skipped",
       "taken_evidence": "",
-      "title": "Request: Authenticode-signed Windows x64 workerd.exe for Smart App Control",
-      "url": "https://github.com/cloudflare/workerd/issues/9028"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "default"
-      ],
-      "assignees": [],
-      "author": "NathanDrake2406",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T05:58:53Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 9026,
-      "org": "cloudflare",
-      "repo": "workerd",
-      "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Expose a callback for when microtasks have drained",
-      "url": "https://github.com/cloudflare/workerd/issues/9026"
+      "title": "🐛 BUG: local Images binding ignores the flip transform",
+      "url": "https://github.com/cloudflare/workers-sdk/issues/17407"
     },
     {
       "acceptance": "blocked",
@@ -4157,6 +4068,35 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
+        "linked_pr"
+      ],
+      "assignees": [],
+      "author": "harshitt13",
+      "author_association": "MEMBER",
+      "comments": 1,
+      "created_at": "2026-12-06T05:23:27Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug",
+        "needs triage",
+        "receiver/zipkin"
+      ],
+      "linked_pr": true,
+      "number": 53982,
+      "org": "open-telemetry",
+      "repo": "opentelemetry-collector-contrib",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "[receiver/zipkin] Request handler ignores body read errors",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53982"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
         "claimed:woeter69(body)",
         "label:needs triage"
       ],
@@ -4185,225 +4125,54 @@
       "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53971"
     },
     {
-      "acceptance": "blocked",
+      "acceptance": "medium",
       "acceptance_reasons": [
-        "linked_pr"
+        "default"
       ],
       "assignees": [],
-      "author": "harshitt13",
-      "author_association": "MEMBER",
+      "author": "TanmayThakur2209",
+      "author_association": "NONE",
       "comments": 1,
-      "created_at": "2026-12-05T08:51:00Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug",
-        "needs triage"
-      ],
-      "linked_pr": true,
-      "number": 53967,
-      "org": "open-telemetry",
-      "repo": "opentelemetry-collector-contrib",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[receiver/googlecloudpubsub] A second Start call can return nil after initialization fails",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/53967"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "HimanshuDeshbhratar",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T13:00:57Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": true,
-      "number": 4462,
-      "org": "open-telemetry",
-      "repo": "opentelemetry-demo",
-      "self_claim": true,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[frontend] /api/recommendations sends product IDs to the recommendation service one character at a time",
-      "url": "https://github.com/open-telemetry/opentelemetry-demo/issues/4462"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "adityareddy-dev"
-      ],
-      "author": "adityareddy-dev",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T08:25:56Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [
-        "contribution welcome"
-      ],
-      "linked_pr": true,
-      "number": 1511,
-      "org": "open-telemetry",
-      "repo": "opentelemetry-ecosystem-explorer",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "adityareddy-dev",
-      "title": "sitemap.xml omits 14 live semantic-conventions URLs linked from llms.txt",
-      "url": "https://github.com/open-telemetry/opentelemetry-ecosystem-explorer/issues/1511"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "adityareddy-dev"
-      ],
-      "author": "adityareddy-dev",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T08:25:54Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [
-        "contribution welcome"
-      ],
-      "linked_pr": true,
-      "number": 1510,
-      "org": "open-telemetry",
-      "repo": "opentelemetry-ecosystem-explorer",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "adityareddy-dev",
-      "title": "Production Collector /diff URLs return HTTP 404 and Page not found title",
-      "url": "https://github.com/open-telemetry/opentelemetry-ecosystem-explorer/issues/1510"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "adityareddy-dev"
-      ],
-      "author": "adityareddy-dev",
-      "author_association": "MEMBER",
-      "comments": 1,
-      "created_at": "2026-12-05T08:25:52Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [
-        "contribution welcome"
-      ],
-      "linked_pr": true,
-      "number": 1509,
-      "org": "open-telemetry",
-      "repo": "opentelemetry-ecosystem-explorer",
-      "self_claim": true,
-      "taken": "assigned",
-      "taken_evidence": "adityareddy-dev",
-      "title": "screenshots-baseline.yml failing since Oct 28 on contrib-only Collector patch releases",
-      "url": "https://github.com/open-telemetry/opentelemetry-ecosystem-explorer/issues/1509"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "claimed:adityareddy-dev(body)",
-        "default",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "adityareddy-dev",
-      "author_association": "MEMBER",
-      "comments": 0,
-      "created_at": "2026-12-05T08:25:50Z",
+      "created_at": "2026-12-06T13:04:57Z",
       "fix": "medium",
       "fix_reasons": [
         "default"
       ],
       "labels": [],
       "linked_pr": false,
-      "number": 1508,
+      "number": 1517,
       "org": "open-telemetry",
       "repo": "opentelemetry-ecosystem-explorer",
-      "self_claim": true,
-      "taken": "claimed",
-      "taken_evidence": "adityareddy-dev(body)",
-      "title": "sync-main-to-v1.yml failing since Oct 22 (v1 staging 167 commits behind)",
-      "url": "https://github.com/open-telemetry/opentelemetry-ecosystem-explorer/issues/1508"
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "Generate agent-ready Python package detail pages with Markdown and SEO metadata",
+      "url": "https://github.com/open-telemetry/opentelemetry-ecosystem-explorer/issues/1517"
     },
     {
-      "acceptance": "blocked",
+      "acceptance": "medium",
       "acceptance_reasons": [
-        "claimed:yuminn-k(body)",
         "default"
       ],
       "assignees": [],
-      "author": "yuminn-k",
-      "author_association": "CONTRIBUTOR",
+      "author": "sukanta1991",
+      "author_association": "NONE",
       "comments": 0,
-      "created_at": "2026-12-05T11:56:57Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:panic"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 9729,
-      "org": "open-telemetry",
-      "repo": "opentelemetry-go",
-      "self_claim": true,
-      "taken": "claimed",
-      "taken_evidence": "yuminn-k(body)",
-      "title": "sdk/trace: NewBatchSpanProcessor panics on negative WithMaxQueueSize/WithMaxExportBatchSize",
-      "url": "https://github.com/open-telemetry/opentelemetry-go/issues/9729"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "linked_pr"
-      ],
-      "assignees": [],
-      "author": "yuminn-k",
-      "author_association": "CONTRIBUTOR",
-      "comments": 0,
-      "created_at": "2026-12-05T11:57:01Z",
+      "created_at": "2026-12-06T11:11:11Z",
       "fix": "high",
       "fix_reasons": [
-        "title:bug",
-        "body>6000"
+        "title:proposal"
       ],
       "labels": [],
-      "linked_pr": true,
-      "number": 10516,
+      "linked_pr": false,
+      "number": 1516,
       "org": "open-telemetry",
-      "repo": "opentelemetry-go-contrib",
-      "self_claim": true,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "[Bug]: otelconf ignores event and link limits in tracer_provider.limits",
-      "url": "https://github.com/open-telemetry/opentelemetry-go-contrib/issues/10516"
+      "repo": "opentelemetry-ecosystem-explorer",
+      "self_claim": false,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "Proposal: Support discovery of OpenTelemetry developer tools and IDE integrations",
+      "url": "https://github.com/open-telemetry/opentelemetry-ecosystem-explorer/issues/1516"
     },
     {
       "acceptance": "blocked",
@@ -4411,24 +4180,24 @@
         "linked_pr"
       ],
       "assignees": [],
-      "author": "thswlsqls",
+      "author": "Elvand-Lie",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T11:11:42Z",
+      "created_at": "2026-12-06T09:48:48Z",
       "fix": "medium",
       "fix_reasons": [
-        "default"
+        "title:bug"
       ],
       "labels": [],
       "linked_pr": true,
-      "number": 9100,
+      "number": 162,
       "org": "open-telemetry",
-      "repo": "opentelemetry-java",
+      "repo": "opentelemetry-go-compile-contrib",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "ComponentProvider Javadoc describes outdated Resource provider behavior",
-      "url": "https://github.com/open-telemetry/opentelemetry-java/issues/9100"
+      "title": "bug(instrumentation/database/sql): SQLite spans report server.address \"sqlite3\" over tcp, and socket, pipe and udp connections report tcp",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-contrib/issues/162"
     },
     {
       "acceptance": "blocked",
@@ -4436,24 +4205,24 @@
         "linked_pr"
       ],
       "assignees": [],
-      "author": "thswlsqls",
+      "author": "Elvand-Lie",
       "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T11:09:57Z",
+      "created_at": "2026-12-06T09:48:50Z",
       "fix": "medium",
       "fix_reasons": [
-        "default"
+        "title:bug"
       ],
       "labels": [],
       "linked_pr": true,
-      "number": 9098,
+      "number": 1972,
       "org": "open-telemetry",
-      "repo": "opentelemetry-java",
+      "repo": "opentelemetry-go-compile-instrumentation",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "Declarative config rejects numeric array attributes with integer or mixed-size elements",
-      "url": "https://github.com/open-telemetry/opentelemetry-java/issues/9098"
+      "title": "bug(tool/internal/setup): OTELC_UNLOCKED_COMPILE=1 fails when setup raises the go line above the local Go",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/issues/1972"
     },
     {
       "acceptance": "blocked",
@@ -4552,27 +4321,27 @@
         "linked_pr"
       ],
       "assignees": [],
-      "author": "thompson-tomo",
-      "author_association": "CONTRIBUTOR",
+      "author": "Sanyam26362",
+      "author_association": "NONE",
       "comments": 0,
-      "created_at": "2026-12-05T11:21:21Z",
+      "created_at": "2026-12-06T08:01:48Z",
       "fix": "high",
       "fix_reasons": [
-        "label:enhancement"
+        "label:bug",
+        "body>6000"
       ],
       "labels": [
-        "enhancement",
-        "python"
+        "bug"
       ],
       "linked_pr": true,
-      "number": 2811,
+      "number": 6034,
       "org": "open-telemetry",
-      "repo": "opentelemetry-lambda",
+      "repo": "opentelemetry-python",
       "self_claim": false,
       "taken": "open_pr",
       "taken_evidence": "linked:pr",
-      "title": "Add Python 3.15 lambda runtime",
-      "url": "https://github.com/open-telemetry/opentelemetry-lambda/issues/2811"
+      "title": "`opentelemetry-sdk`: async metric observations from timed-out `collect()` leak into subsequent collections",
+      "url": "https://github.com/open-telemetry/opentelemetry-python/issues/6034"
     },
     {
       "acceptance": "medium",
@@ -4602,30 +4371,30 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "open_pr:#12997",
-        "default"
+        "linked_pr"
       ],
       "assignees": [],
-      "author": "kakabisht",
-      "author_association": "NONE",
+      "author": "gngsn",
+      "author_association": "CONTRIBUTOR",
       "comments": 0,
-      "created_at": "2026-12-05T07:36:14Z",
-      "fix": "low",
+      "created_at": "2026-12-06T08:43:39Z",
+      "fix": "high",
       "fix_reasons": [
-        "label:docs"
+        "label:bug",
+        "body>6000"
       ],
       "labels": [
-        "docs"
+        "bug"
       ],
-      "linked_pr": false,
-      "number": 12996,
+      "linked_pr": true,
+      "number": 1186,
       "org": "open-telemetry",
-      "repo": "opentelemetry.io",
+      "repo": "opentelemetry-python-genai",
       "self_claim": false,
       "taken": "open_pr",
-      "taken_evidence": "#12997",
-      "title": "[DOCS] Fix a small type case typo in docs/zero-code/java/agent/disable/ to change GRPC to gRPC.",
-      "url": "https://github.com/open-telemetry/opentelemetry.io/issues/12996"
+      "taken_evidence": "linked:pr",
+      "title": "[anthropic] Chat span is marked as failed when caller code raises after a messages.stream() helper has read the full response",
+      "url": "https://github.com/open-telemetry/opentelemetry-python-genai/issues/1186"
     },
     {
       "acceptance": "blocked",
@@ -4641,7 +4410,10 @@
       "fix_reasons": [
         "default"
       ],
-      "labels": [],
+      "labels": [
+        "inconsistency",
+        "lang:rust"
+      ],
       "linked_pr": true,
       "number": 5045,
       "org": "open-telemetry",
@@ -4667,7 +4439,11 @@
       "fix_reasons": [
         "default"
       ],
-      "labels": [],
+      "labels": [
+        "area:otap-spec",
+        "inconsistency",
+        "lang:rust"
+      ],
       "linked_pr": false,
       "number": 5044,
       "org": "open-telemetry",
@@ -4677,32 +4453,6 @@
       "taken_evidence": "#5028",
       "title": "Reconcile missing active column semantics for OTAP AnyValue across spec, views, and encoder",
       "url": "https://github.com/open-telemetry/otel-arrow/issues/5044"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "open_pr:#435",
-        "default"
-      ],
-      "assignees": [],
-      "author": "ymotongpoo",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T11:57:55Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "default"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 436,
-      "org": "open-telemetry",
-      "repo": "sig-end-user",
-      "self_claim": false,
-      "taken": "open_pr",
-      "taken_evidence": "#435",
-      "title": "Humans of OTel: Open Source Summit Japan",
-      "url": "https://github.com/open-telemetry/sig-end-user/issues/436"
     },
     {
       "acceptance": "medium",
@@ -4728,6 +4478,82 @@
       "taken_evidence": "",
       "title": "False positive: npm adorn 0.1.0 and 0.1.1 in MAL-2025-14109",
       "url": "https://github.com/ossf/malicious-packages/issues/1917"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "rigalis",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T11:28:27Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:crash"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 582,
+      "org": "ossf",
+      "repo": "oss-crs",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "CRSComposeConfig.from_dict() crashes on non-mapping YAML roots",
+      "url": "https://github.com/ossf/oss-crs/issues/582"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "claimed:Nakshatra480(body)",
+        "default"
+      ],
+      "assignees": [],
+      "author": "Nakshatra480",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T10:59:02Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:wrong"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 581,
+      "org": "ossf",
+      "repo": "oss-crs",
+      "self_claim": true,
+      "taken": "claimed",
+      "taken_evidence": "Nakshatra480(body)",
+      "title": "libCRS register-submit-dir submits files that are still being written, duplicating PoVs under wrong names",
+      "url": "https://github.com/ossf/oss-crs/issues/581"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "Vivek1106-04",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T07:56:49Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 579,
+      "org": "ossf",
+      "repo": "oss-crs",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "Runs with llm_config fail on Colima: compose temp dir under /tmp is not visible to the Docker daemon",
+      "url": "https://github.com/ossf/oss-crs/issues/579"
     },
     {
       "acceptance": "blocked",
@@ -4782,8 +4608,7 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "claimed:Nakshatra480",
-        "default"
+        "linked_pr"
       ],
       "assignees": [],
       "author": "Nakshatra480",
@@ -4795,41 +4620,15 @@
         "default"
       ],
       "labels": [],
-      "linked_pr": false,
+      "linked_pr": true,
       "number": 571,
       "org": "ossf",
       "repo": "oss-crs",
       "self_claim": false,
-      "taken": "claimed",
-      "taken_evidence": "Nakshatra480",
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
       "title": "oss-crs clean ignores flags placed before the subcommand",
       "url": "https://github.com/ossf/oss-crs/issues/571"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "claimed:darshil89(body)",
-        "default"
-      ],
-      "assignees": [],
-      "author": "darshil89",
-      "author_association": "NONE",
-      "comments": 0,
-      "created_at": "2026-12-05T11:18:19Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "title:fails"
-      ],
-      "labels": [],
-      "linked_pr": false,
-      "number": 570,
-      "org": "ossf",
-      "repo": "oss-crs",
-      "self_claim": true,
-      "taken": "claimed",
-      "taken_evidence": "darshil89(body)",
-      "title": "prepare fails on Apple Silicon: arm64 base-runner has Python 3.8 (runner-sidecar fastapi pin), and Nix seccomp fails under amd64 emulation",
-      "url": "https://github.com/ossf/oss-crs/issues/570"
     },
     {
       "acceptance": "blocked",
@@ -4837,24 +4636,74 @@
         "linked_pr"
       ],
       "assignees": [],
-      "author": "SATVIKsynopsis",
+      "author": "om29dev",
       "author_association": "NONE",
       "comments": 0,
-      "created_at": "2026-12-05T08:29:09Z",
+      "created_at": "2026-12-06T06:44:18Z",
+      "fix": "high",
+      "fix_reasons": [
+        "title:feat:"
+      ],
+      "labels": [],
+      "linked_pr": true,
+      "number": 5542,
+      "org": "ossf",
+      "repo": "scorecard",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "feat: add RepoClient adapter for Forgejo, Gitea, and Codeberg",
+      "url": "https://github.com/ossf/scorecard/issues/5542"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "Akshats-git",
+      "author_association": "NONE",
+      "comments": 1,
+      "created_at": "2026-12-06T09:55:49Z",
+      "fix": "low",
+      "fix_reasons": [
+        "title:readme"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 39,
+      "org": "ossf",
+      "repo": "wg-bear",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "README: Community Office Hours section is out of date and its schedule link requires sign-in",
+      "url": "https://github.com/ossf/wg-bear/issues/39"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "Vivek1106-04",
+      "author_association": "NONE",
+      "comments": 4,
+      "created_at": "2026-12-06T07:18:17Z",
       "fix": "medium",
       "fix_reasons": [
         "default"
       ],
       "labels": [],
-      "linked_pr": true,
-      "number": 568,
+      "linked_pr": false,
+      "number": 38,
       "org": "ossf",
-      "repo": "oss-crs",
-      "self_claim": true,
-      "taken": "open_pr",
-      "taken_evidence": "linked:pr",
-      "title": "Zero memory values pass validation and remove the container memory limit",
-      "url": "https://github.com/ossf/oss-crs/issues/568"
+      "repo": "wg-bear",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "Inherited-risk pilot: unknown Scorecard results cluster under a few owners",
+      "url": "https://github.com/ossf/wg-bear/issues/38"
     },
     {
       "acceptance": "medium",
@@ -4864,7 +4713,7 @@
       "assignees": [],
       "author": "charantejguniganti",
       "author_association": "NONE",
-      "comments": 3,
+      "comments": 6,
       "created_at": "2026-12-05T19:08:26Z",
       "fix": "high",
       "fix_reasons": [
@@ -4937,24 +4786,49 @@
         "default"
       ],
       "assignees": [],
-      "author": "ninadphalak",
+      "author": "sandeep-dhuri",
       "author_association": "NONE",
       "comments": 0,
-      "created_at": "2026-12-05T05:04:11Z",
+      "created_at": "2026-12-06T05:24:51Z",
       "fix": "medium",
       "fix_reasons": [
         "default"
       ],
       "labels": [],
       "linked_pr": false,
-      "number": 1249,
-      "org": "OWASP",
-      "repo": "AISVS",
+      "number": 1214,
+      "org": "ossf",
+      "repo": "wg-best-practices-os-developers",
       "self_claim": false,
       "taken": "free",
       "taken_evidence": "",
-      "title": "[1.02] C7.3: output controls on a streamed response can act after the content is released",
-      "url": "https://github.com/OWASP/AISVS/issues/1249"
+      "title": "AI Code Assistant Instructions guide: instruction files are not enforcement (new data)",
+      "url": "https://github.com/ossf/wg-best-practices-os-developers/issues/1214"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "hackermeai",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T07:15:16Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 3158,
+      "org": "OWASP",
+      "repo": "CheatSheetSeries",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "Update: HTTP_Headers_Cheat_Sheet — add a curl check and Security Headers to the testing section",
+      "url": "https://github.com/OWASP/CheatSheetSeries/issues/3158"
     },
     {
       "acceptance": "medium",
@@ -4986,33 +4860,178 @@
       "url": "https://github.com/OWASP/CheatSheetSeries/issues/3155"
     },
     {
-      "acceptance": "medium",
+      "acceptance": "blocked",
       "acceptance_reasons": [
-        "default"
+        "linked_pr"
       ],
       "assignees": [],
-      "author": "grishxnder",
-      "author_association": "NONE",
-      "comments": 1,
-      "created_at": "2026-12-05T13:38:05Z",
+      "author": "aseel-707",
+      "author_association": "CONTRIBUTOR",
+      "comments": 3,
+      "created_at": "2026-12-06T12:25:53Z",
       "fix": "medium",
       "fix_reasons": [
-        "default"
+        "label:bug"
       ],
       "labels": [
-        "ACK_WAITING",
-        "HELP_WANTED",
-        "UPDATE_CS"
+        "bug",
+        "needs triage"
+      ],
+      "linked_pr": true,
+      "number": 2007,
+      "org": "OWASP",
+      "repo": "cve-lite-cli",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "Fix Windows path-handling bugs and test suite compatibility",
+      "url": "https://github.com/OWASP/cve-lite-cli/issues/2007"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "label:in-house"
+      ],
+      "assignees": [],
+      "author": "sonukapoor",
+      "author_association": "COLLABORATOR",
+      "comments": 0,
+      "created_at": "2026-12-06T12:19:55Z",
+      "fix": "low",
+      "fix_reasons": [
+        "label:documentation"
+      ],
+      "labels": [
+        "documentation",
+        "in-house"
+      ],
+      "linked_pr": true,
+      "number": 2005,
+      "org": "OWASP",
+      "repo": "cve-lite-cli",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "docs: list every network request the CLI makes",
+      "url": "https://github.com/OWASP/cve-lite-cli/issues/2005"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "label:in-house"
+      ],
+      "assignees": [],
+      "author": "sonukapoor",
+      "author_association": "COLLABORATOR",
+      "comments": 0,
+      "created_at": "2026-12-06T12:19:54Z",
+      "fix": "low",
+      "fix_reasons": [
+        "label:documentation"
+      ],
+      "labels": [
+        "documentation",
+        "in-house"
+      ],
+      "linked_pr": true,
+      "number": 2004,
+      "org": "OWASP",
+      "repo": "cve-lite-cli",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "docs: state what stays stable in the --json output",
+      "url": "https://github.com/OWASP/cve-lite-cli/issues/2004"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "label:in-house"
+      ],
+      "assignees": [],
+      "author": "sonukapoor",
+      "author_association": "COLLABORATOR",
+      "comments": 0,
+      "created_at": "2026-12-06T12:19:53Z",
+      "fix": "low",
+      "fix_reasons": [
+        "label:documentation"
+      ],
+      "labels": [
+        "documentation",
+        "in-house"
+      ],
+      "linked_pr": true,
+      "number": 2003,
+      "org": "OWASP",
+      "repo": "cve-lite-cli",
+      "self_claim": false,
+      "taken": "open_pr",
+      "taken_evidence": "linked:pr",
+      "title": "docs: a page explaining our published security advisories",
+      "url": "https://github.com/OWASP/cve-lite-cli/issues/2003"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "claimed:Medhansh-741",
+        "label:needs triage"
+      ],
+      "assignees": [],
+      "author": "Medhansh-741",
+      "author_association": "CONTRIBUTOR",
+      "comments": 2,
+      "created_at": "2026-12-06T12:19:27Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "bug",
+        "ci",
+        "needs triage"
       ],
       "linked_pr": false,
-      "number": 3153,
+      "number": 2002,
       "org": "OWASP",
-      "repo": "CheatSheetSeries",
+      "repo": "cve-lite-cli",
+      "self_claim": true,
+      "taken": "claimed",
+      "taken_evidence": "Medhansh-741",
+      "title": "[Bug] PR delta comment tells you to run `cve-lite .` for a Python fix, which doesn't scan Python",
+      "url": "https://github.com/OWASP/cve-lite-cli/issues/2002"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "assigned"
+      ],
+      "assignees": [
+        "Medhansh-741"
+      ],
+      "author": "sonukapoor",
+      "author_association": "COLLABORATOR",
+      "comments": 6,
+      "created_at": "2026-12-06T11:30:33Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:enhancement"
+      ],
+      "labels": [
+        "ci",
+        "documentation",
+        "enhancement",
+        "help wanted"
+      ],
+      "linked_pr": true,
+      "number": 2000,
+      "org": "OWASP",
+      "repo": "cve-lite-cli",
       "self_claim": false,
-      "taken": "free",
-      "taken_evidence": "",
-      "title": "Update: AI Agent Security Cheat Sheet",
-      "url": "https://github.com/OWASP/CheatSheetSeries/issues/3153"
+      "taken": "assigned",
+      "taken_evidence": "Medhansh-741",
+      "title": "GitHub Action and GitLab template: add a python input",
+      "url": "https://github.com/OWASP/cve-lite-cli/issues/2000"
     },
     {
       "acceptance": "blocked",
@@ -5138,64 +5157,6 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "haseeb-muneer"
-      ],
-      "author": "haseeb-muneer",
-      "author_association": "NONE",
-      "comments": 5,
-      "created_at": "2026-12-05T06:56:18Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": true,
-      "number": 1982,
-      "org": "OWASP",
-      "repo": "cve-lite-cli",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "haseeb-muneer",
-      "title": "[Bug] Unreadable directories are silently skipped while multi-folder scans report complete",
-      "url": "https://github.com/OWASP/cve-lite-cli/issues/1982"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "ARYAN0-work"
-      ],
-      "author": "ARYAN0-work",
-      "author_association": "NONE",
-      "comments": 3,
-      "created_at": "2026-12-05T11:06:53Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": true,
-      "number": 71,
-      "org": "OWASP",
-      "repo": "DecodeBox",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "ARYAN0-work",
-      "title": "Embedded detection misses valid payloads after 64 invalid Base64 candidates",
-      "url": "https://github.com/OWASP/DecodeBox/issues/71"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
         "linked_pr"
       ],
       "assignees": [],
@@ -5217,6 +5178,59 @@
       "taken_evidence": "linked:pr",
       "title": "Template-string SQL in Python",
       "url": "https://github.com/OWASP/legacy2mcp/issues/208"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "subhamchauhan0",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T07:23:48Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:enhancement"
+      ],
+      "labels": [
+        "enhancement"
+      ],
+      "linked_pr": false,
+      "number": 6020,
+      "org": "OWASP",
+      "repo": "Nest",
+      "self_claim": true,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "Add unit tests for useFormValidation and EntityChannelLinks components",
+      "url": "https://github.com/OWASP/Nest/issues/6020"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "claimed:kunaalxoxo(body)",
+        "default"
+      ],
+      "assignees": [],
+      "author": "kunaalxoxo",
+      "author_association": "NONE",
+      "comments": 1,
+      "created_at": "2026-12-06T06:56:09Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "title:bug"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 6018,
+      "org": "OWASP",
+      "repo": "Nest",
+      "self_claim": true,
+      "taken": "claimed",
+      "taken_evidence": "kunaalxoxo(body)",
+      "title": "[Bug] Invalid mentorLogins raises raw ValueError and renders error under Name field in ModuleForm",
+      "url": "https://github.com/OWASP/Nest/issues/6018"
     },
     {
       "acceptance": "blocked",
@@ -5352,63 +5366,6 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "assigned"
-      ],
-      "assignees": [
-        "subhamchauhan0"
-      ],
-      "author": "subhamchauhan0",
-      "author_association": "NONE",
-      "comments": 2,
-      "created_at": "2026-12-05T07:30:40Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": false,
-      "number": 6008,
-      "org": "OWASP",
-      "repo": "Nest",
-      "self_claim": false,
-      "taken": "assigned",
-      "taken_evidence": "subhamchauhan0",
-      "title": "fix(owasp): truncate or validate unbounded LLM fields in board_activity translator to prevent DataError",
-      "url": "https://github.com/OWASP/Nest/issues/6008"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "claimed:krxsh007",
-        "default"
-      ],
-      "assignees": [],
-      "author": "krxsh007",
-      "author_association": "CONTRIBUTOR",
-      "comments": 1,
-      "created_at": "2026-12-05T07:16:04Z",
-      "fix": "medium",
-      "fix_reasons": [
-        "label:bug"
-      ],
-      "labels": [
-        "bug"
-      ],
-      "linked_pr": false,
-      "number": 6007,
-      "org": "OWASP",
-      "repo": "Nest",
-      "self_claim": false,
-      "taken": "claimed",
-      "taken_evidence": "krxsh007",
-      "title": "[Bug] GitHub login matches accounts by mutable username and exposes private emails",
-      "url": "https://github.com/OWASP/Nest/issues/6007"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
         "linked_pr"
       ],
       "assignees": [],
@@ -5530,11 +5487,67 @@
       "taken_evidence": "linked:pr",
       "title": "DefectDojo (.dd.json) report crashes with ValueError on MySQL (dates without microseconds)",
       "url": "https://github.com/OWASP/Nettacker/issues/1967"
+    },
+    {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "claimed:ARYAN0-work(body)",
+        "default"
+      ],
+      "assignees": [],
+      "author": "ARYAN0-work",
+      "author_association": "CONTRIBUTOR",
+      "comments": 1,
+      "created_at": "2026-12-06T11:11:40Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "label:bug"
+      ],
+      "labels": [
+        "area:admin",
+        "bug",
+        "scoring",
+        "size:S"
+      ],
+      "linked_pr": false,
+      "number": 890,
+      "org": "OWASP",
+      "repo": "owasp-ctf-in-a-box",
+      "self_claim": true,
+      "taken": "claimed",
+      "taken_evidence": "ARYAN0-work(body)",
+      "title": "Master reset race allows in-flight scoring submissions to restore deleted solves",
+      "url": "https://github.com/OWASP/owasp-ctf-in-a-box/issues/890"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "default"
+      ],
+      "assignees": [],
+      "author": "RiccardoBiosas",
+      "author_association": "NONE",
+      "comments": 0,
+      "created_at": "2026-12-06T06:15:18Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [],
+      "linked_pr": false,
+      "number": 45,
+      "org": "OWASP",
+      "repo": "owasp-scs",
+      "self_claim": false,
+      "taken": "free",
+      "taken_evidence": "",
+      "title": "SCSVS-CRYPTO: add Groth16 malleability",
+      "url": "https://github.com/OWASP/owasp-scs/issues/45"
     }
   ],
   "notes": [
     {
-      "detail": "starter 池只取最近更新的 100 筆（stopped at 1 pages of 1076）",
+      "detail": "starter 池只取最近更新的 100 筆（stopped at 1 pages of 1073）",
       "org": "apache"
     },
     {
@@ -5542,7 +5555,7 @@
       "org": "open-telemetry"
     },
     {
-      "detail": "starter 池只取最近更新的 100 筆（stopped at 1 pages of 125）",
+      "detail": "starter 池只取最近更新的 100 筆（stopped at 1 pages of 122）",
       "org": "OWASP"
     },
     {
@@ -5552,15 +5565,15 @@
   ],
   "orgs": [
     {
-      "issues": 137,
+      "issues": 140,
       "org": "apache",
-      "repos": 50,
+      "repos": 55,
       "status": "ok"
     },
     {
-      "issues": 20,
+      "issues": 14,
       "org": "open-telemetry",
-      "repos": 12,
+      "repos": 9,
       "status": "ok"
     },
     {
@@ -5570,19 +5583,19 @@
       "status": "ok"
     },
     {
-      "issues": 9,
+      "issues": 14,
       "org": "ossf",
-      "repos": 3,
+      "repos": 5,
       "status": "ok"
     },
     {
-      "issues": 20,
+      "issues": 13,
       "org": "cloudflare",
-      "repos": 10,
+      "repos": 7,
       "status": "ok"
     },
     {
-      "issues": 22,
+      "issues": 27,
       "org": "OWASP",
       "repos": 7,
       "status": "ok"
@@ -6095,6 +6108,36 @@
         "label:help wanted"
       ],
       "assignees": [],
+      "author": "elijahbenizzy",
+      "author_association": "CONTRIBUTOR",
+      "comments": 9,
+      "created_at": "2024-12-11T21:52:15Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:kind/feature"
+      ],
+      "labels": [
+        "area/storage",
+        "help wanted",
+        "kind/feature",
+        "priority/low"
+      ],
+      "linked_pr": false,
+      "number": 467,
+      "org": "apache",
+      "repo": "burr",
+      "self_claim": false,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "Object/Blob store capabilities",
+      "url": "https://github.com/apache/burr/issues/467"
+    },
+    {
+      "acceptance": "low",
+      "acceptance_reasons": [
+        "label:help wanted"
+      ],
+      "assignees": [],
       "author": "skrawcz",
       "author_association": "CONTRIBUTOR",
       "comments": 5,
@@ -6444,7 +6487,7 @@
     {
       "acceptance": "blocked",
       "acceptance_reasons": [
-        "open_pr:#21028",
+        "merged_pr:#21028",
         "label:contributions welcome",
         "maintainer-filed"
       ],
@@ -6466,7 +6509,7 @@
       "org": "apache",
       "repo": "druid",
       "self_claim": false,
-      "taken": "open_pr",
+      "taken": "merged_pr",
       "taken_evidence": "#21028",
       "title": "CI infra: GitHub-hosted runner shuts down or loses communication mid-job",
       "url": "https://github.com/apache/druid/issues/20872"
@@ -6709,6 +6752,36 @@
       "taken_evidence": "",
       "title": "Tracking Issue: Developer Tasks Suitable for Contributors",
       "url": "https://github.com/apache/kvrocks/issues/3516"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "label:good first issue",
+        "maintainer-filed"
+      ],
+      "assignees": [],
+      "author": "PragmaTwice",
+      "author_association": "MEMBER",
+      "comments": 4,
+      "created_at": "2024-07-15T07:55:27Z",
+      "fix": "high",
+      "fix_reasons": [
+        "label:enhancement"
+      ],
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "help wanted"
+      ],
+      "linked_pr": false,
+      "number": 2425,
+      "org": "apache",
+      "repo": "kvrocks",
+      "self_claim": false,
+      "taken": "skipped",
+      "taken_evidence": "",
+      "title": "Support count-min sketch data structure and commands",
+      "url": "https://github.com/apache/kvrocks/issues/2425"
     },
     {
       "acceptance": "blocked",
@@ -7285,7 +7358,7 @@
       "assignees": [],
       "author": "slachiewicz",
       "author_association": "MEMBER",
-      "comments": 0,
+      "comments": 1,
       "created_at": "2026-11-27T19:33:17Z",
       "fix": "medium",
       "fix_reasons": [
@@ -8379,6 +8452,36 @@
       "url": "https://github.com/apache/seatunnel/issues/10284"
     },
     {
+      "acceptance": "blocked",
+      "acceptance_reasons": [
+        "claimed:ryanmeowy",
+        "label:good first issue",
+        "maintainer-filed"
+      ],
+      "assignees": [],
+      "author": "zhangshenghang",
+      "author_association": "MEMBER",
+      "comments": 52,
+      "created_at": "2025-12-17T12:29:55Z",
+      "fix": "low",
+      "fix_reasons": [
+        "label:good first issue"
+      ],
+      "labels": [
+        "good first issue",
+        "help wanted"
+      ],
+      "linked_pr": false,
+      "number": 10203,
+      "org": "apache",
+      "repo": "seatunnel",
+      "self_claim": false,
+      "taken": "claimed",
+      "taken_evidence": "ryanmeowy",
+      "title": "[Feature][Connector-\bv2][MySQL] Support dynamic discovery of new tables for regex-based multi-table sync",
+      "url": "https://github.com/apache/seatunnel/issues/10203"
+    },
+    {
       "acceptance": "medium",
       "acceptance_reasons": [
         "label:help wanted",
@@ -8436,36 +8539,6 @@
       "taken_evidence": "#9282",
       "title": "[STORM-3834] Fix ERROR and warnings creating java docs",
       "url": "https://github.com/apache/storm/issues/7616"
-    },
-    {
-      "acceptance": "blocked",
-      "acceptance_reasons": [
-        "claimed:ANMOLSCRIPT",
-        "label:good first issue"
-      ],
-      "assignees": [],
-      "author": "JosiahWI",
-      "author_association": "CONTRIBUTOR",
-      "comments": 1,
-      "created_at": "2026-12-02T16:40:38Z",
-      "fix": "low",
-      "fix_reasons": [
-        "label:good first issue"
-      ],
-      "labels": [
-        "Bug",
-        "Good First Issue",
-        "HostDB"
-      ],
-      "linked_pr": false,
-      "number": 14204,
-      "org": "apache",
-      "repo": "trafficserver",
-      "self_claim": false,
-      "taken": "claimed",
-      "taken_evidence": "ANMOLSCRIPT",
-      "title": "HostDBContinuation::init memsets a polymorphic Action",
-      "url": "https://github.com/apache/trafficserver/issues/14204"
     },
     {
       "acceptance": "blocked",
@@ -19122,37 +19195,6 @@
       "assignees": [],
       "author": "bvenkata",
       "author_association": "COLLABORATOR",
-      "comments": 2,
-      "created_at": "2026-11-29T23:09:56Z",
-      "fix": "high",
-      "fix_reasons": [
-        "label:enhancement"
-      ],
-      "labels": [
-        "adapter",
-        "enhancement",
-        "help wanted",
-        "legacy-tech"
-      ],
-      "linked_pr": false,
-      "number": 99,
-      "org": "OWASP",
-      "repo": "legacy2mcp",
-      "self_claim": false,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "Adapter: Redis (allowlisted key lookups)",
-      "url": "https://github.com/OWASP/legacy2mcp/issues/99"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "label:help wanted",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "bvenkata",
-      "author_association": "COLLABORATOR",
       "comments": 0,
       "created_at": "2026-11-29T23:09:52Z",
       "fix": "high",
@@ -19248,7 +19290,7 @@
       "assignees": [],
       "author": "bvenkata",
       "author_association": "COLLABORATOR",
-      "comments": 0,
+      "comments": 1,
       "created_at": "2026-11-29T23:09:33Z",
       "fix": "high",
       "fix_reasons": [
@@ -19302,38 +19344,6 @@
       "taken_evidence": "",
       "title": "Adapter: Microsoft Access (.mdb / .accdb) dialect for the database adapter",
       "url": "https://github.com/OWASP/legacy2mcp/issues/93"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "label:help wanted",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "bvenkata",
-      "author_association": "COLLABORATOR",
-      "comments": 0,
-      "created_at": "2026-11-29T23:09:22Z",
-      "fix": "high",
-      "fix_reasons": [
-        "label:enhancement"
-      ],
-      "labels": [
-        "adapter",
-        "enhancement",
-        "good first adapter",
-        "help wanted",
-        "legacy-tech"
-      ],
-      "linked_pr": false,
-      "number": 92,
-      "org": "OWASP",
-      "repo": "legacy2mcp",
-      "self_claim": false,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "Adapter: Firebird / InterBase dialect for the database adapter",
-      "url": "https://github.com/OWASP/legacy2mcp/issues/92"
     },
     {
       "acceptance": "medium",
@@ -20041,37 +20051,6 @@
       "author": "bvenkata",
       "author_association": "COLLABORATOR",
       "comments": 0,
-      "created_at": "2026-11-29T23:01:06Z",
-      "fix": "high",
-      "fix_reasons": [
-        "label:enhancement"
-      ],
-      "labels": [
-        "adapter",
-        "enhancement",
-        "help wanted",
-        "legacy-tech"
-      ],
-      "linked_pr": false,
-      "number": 66,
-      "org": "OWASP",
-      "repo": "legacy2mcp",
-      "self_claim": false,
-      "taken": "skipped",
-      "taken_evidence": "",
-      "title": "Adapter: IBM Db2 dialect for the database adapter (Db2 LUW, z/OS, IBM i)",
-      "url": "https://github.com/OWASP/legacy2mcp/issues/66"
-    },
-    {
-      "acceptance": "medium",
-      "acceptance_reasons": [
-        "label:help wanted",
-        "maintainer-filed"
-      ],
-      "assignees": [],
-      "author": "bvenkata",
-      "author_association": "COLLABORATOR",
-      "comments": 0,
       "created_at": "2026-11-29T23:01:05Z",
       "fix": "high",
       "fix_reasons": [
@@ -20762,6 +20741,62 @@
       "author": "shsingh",
       "author_association": "COLLABORATOR",
       "comments": 0,
+      "created_at": "2023-10-30T06:31:16Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [
+        "documentation/risks",
+        "help wanted"
+      ],
+      "linked_pr": false,
+      "number": 172,
+      "org": "OWASP",
+      "repo": "www-project-machine-learning-security-top-10",
+      "self_claim": false,
+      "taken": "not_checked",
+      "title": "chore(admin): assign owner(s) for ML10 Model Poisoning",
+      "url": "https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/172"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "label:help wanted",
+        "maintainer-filed"
+      ],
+      "assignees": [],
+      "author": "shsingh",
+      "author_association": "COLLABORATOR",
+      "comments": 0,
+      "created_at": "2023-10-30T06:30:33Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [
+        "documentation/risks",
+        "help wanted"
+      ],
+      "linked_pr": false,
+      "number": 171,
+      "org": "OWASP",
+      "repo": "www-project-machine-learning-security-top-10",
+      "self_claim": false,
+      "taken": "not_checked",
+      "title": "chore(admin): assign owner(s) for ML09 Output Integrity Attack",
+      "url": "https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/171"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "label:help wanted",
+        "maintainer-filed"
+      ],
+      "assignees": [],
+      "author": "shsingh",
+      "author_association": "COLLABORATOR",
+      "comments": 0,
       "created_at": "2023-10-30T06:27:05Z",
       "fix": "medium",
       "fix_reasons": [
@@ -20779,6 +20814,34 @@
       "taken": "not_checked",
       "title": "chore(admin): assign owner(s) for ML05 Model Theft",
       "url": "https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/167"
+    },
+    {
+      "acceptance": "medium",
+      "acceptance_reasons": [
+        "label:help wanted",
+        "maintainer-filed"
+      ],
+      "assignees": [],
+      "author": "shsingh",
+      "author_association": "COLLABORATOR",
+      "comments": 1,
+      "created_at": "2023-10-30T06:25:21Z",
+      "fix": "medium",
+      "fix_reasons": [
+        "default"
+      ],
+      "labels": [
+        "documentation/risks",
+        "help wanted"
+      ],
+      "linked_pr": false,
+      "number": 165,
+      "org": "OWASP",
+      "repo": "www-project-machine-learning-security-top-10",
+      "self_claim": false,
+      "taken": "not_checked",
+      "title": "chore(admin): assign owner(s) for ML03 Model Inversion Attack",
+      "url": "https://github.com/OWASP/www-project-machine-learning-security-top-10/issues/165"
     },
     {
       "acceptance": "medium",
@@ -20813,8 +20876,8 @@
   ],
   "taken_checks": {
     "starter": 250,
-    "window": 81
+    "window": 84
   },
-  "verified_at": "2026-12-06T04:59:04Z",
-  "window_start": "2026-12-05T04:59:04Z"
+  "verified_at": "2026-12-06T14:14:33Z",
+  "window_start": "2026-12-05T14:14:33Z"
 }
